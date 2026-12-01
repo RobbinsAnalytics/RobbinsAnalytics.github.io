@@ -1,87 +1,283 @@
 [
   {
-    "objectID": "projects/cascadia-build-by-build.html",
-    "href": "projects/cascadia-build-by-build.html",
-    "title": "Build by Build",
+    "objectID": "projects/cascadia-fee-examiner.html",
+    "href": "projects/cascadia-fee-examiner.html",
+    "title": "Cascadia Fee Examiner",
     "section": "",
-    "text": "Portfolio / Evidence inventory / Case study\n      Build by Build.\n      An inventory of the tests behind the portfolio.\n      Eleven independent projects, brought into one view. Trace the checks each build carried, the results they recorded and the limits that remain.\n      \n        Explore the evidence matrix ↗\n        What changed ↓\n      \n    \n    \n      A route through the build\n      Open a cell.Follow the evidence.\n      Choose a build and a kind of check.Read the recorded outcome and its scope.Follow the artifact or public summary.\n      Start with the comparison ↗\n    \n  \n\n  \n    01 / Portfolio11Independent builds, ordered by first commit\n    02 / Vocabulary15Test-surface definitions, with evidence and limits\n    03 / Extension1Additional definition introduced with Claim Integrity\n  \n  \n    Why this existsWhat changedHow it worksTesting and limitsBuild forward\n  \n\n  \n    The problemMake the evidenceeasier to inspect.Separate project pages explain individual builds. A shared inventory makes their controls comparable without turning the portfolio into a ranking.\n    \n      01Find the checkRebuilds, source governance, numerical checks, presentation review and operation sit in a common vocabulary.\n      02Read its actual stateA report can exist while a check fails, remains deferred or covers only part of the requirement. Its presence alone cannot establish a pass.\n      03Keep the historyThe original ten builds retain every recorded cell. Older projects are not retrofitted to fill the table, and an absent historical artifact creates no remediation debt.\n    \n  \n\n  \n    Reading the comparisonFive states.A clearer distinction.Shape and color carry the state together. Select a mark in the matrix for the path, recorded result and available evidence.\n    \n      ●Artifact recordedA qualifying artifact was recorded. Its scope and actual outcome still matter.\n      ◐Limited evidenceThe record retains a failure, deferral, open item or other limit. Completion is not established.\n      −Not carriedThe original inventory did not record a qualifying artifact for that surface.\n      ?Not assessedThe retained evidence cannot establish presence or absence against the additional definition.\n      ○Not applicableThe requirement does not apply at this build scope or review phase. It is not counted as a pass or an absent artifact.\n    \n    This is a categorical inventory. Artifact counts are not quality percentages, maturity scores or business-performance measures.\n  \n\n  \n    The Claim Integrity extensionExpected work.Completed checks.The original matrix covered ten builds and fourteen surfaces. Claim Integrity adds a build and the expected-event definition, while retaining the earlier evidence.\n    \n      15 / OperationWhat should have arrived?Expected event accounting starts from independently retained triggering facts. A claim never constructed or a promised response never received remains expected work, with its cutoff and timing basis.The obligation itself is explicit, extending population reconciliation beyond the records that arrived.Read the counting rule ↗\n      Completed / Current checklistWhat passed, at which scope?Claim Integrity records 98/98 applicable golden-fixture variants, with 649/649 assertions compared; 81/81 applicable public diagnostic injections; and 22,173/22,173 numerical cells matching.The chart review and restricted four-seat simulated panel are complete. Scheduled operation is N/A for the frozen snapshot.Read the completed checks ↗\n    \n    The ten new cells for earlier builds are not assessed. The original fourteen-column inventory cannot settle the additional capability, and no first-ever capability claim is made. This is an addition to this portfolio inventory, not a change to the shared standards repository.\n  \n\n  \n    The implementationOne retained baseline.A traceable extension.Python combines local JSON records into a static HTML, CSS and JavaScript page. The same inventory feeds the homepage count and miniature.\n    \n      01 / RetainOriginal freezeThe ten-build inventory and its design-standard history keep their October 7 freeze.\n      02 / ExtendPinned evidenceClaim Integrity's row adds source identities, recorded outcomes and their scope.\n      03 / SeparateArtifact and resultA dedicated evidence register keeps a path distinct from the conclusion it can support.\n      04 / RenderPage and miniatureA deterministic builder renders the comparison; the website consumes the same extended inventory.\n    \n    \n      A table that can be readReal row and column headers preserve context. Build and group filters narrow the comparison; sticky headers and build names stay visible while scrolling.\n      Evidence within reachKeyboard-operable cells open the evidence panel with the path, recorded outcome, scope and available artifact or verification summary.\n      A small static stackLocal JSON and a static page fit a categorical comparison. No chart library or database is needed for this inventory.\n    \n    Architecture and provenance\n      Original baselinedata/builds.json and data/standard.json retain their October 7 freeze at 66b9de6. No reread or retrofit of those ten repositories is implied.Claim Integrity extensionRepository evidence is pinned to 9e21fc7. Recorded outcomes come from the frozen public verification snapshot. Served snapshot bytes and later repository artifact bytes retain separate identities where they differ.Deterministic inventorysrc/extend_inventory.py combines the baseline and authored extension. Check mode verifies the unchanged baseline, extension hashes, row and column shape, and explicit not-assessed states.Publication buildersrc/build_expanded_page.py renders the matrix, definitions, scope notes and historical design-standard lane. Website counts and its miniature use the same expanded inventory.\n      The extension is additive. It does not claim all eleven repositories were audited on one date.Inspect the definitions and provenance ↗\n    \n  \n\n  \n    Testing and scopeState what was checked.Keep the limits visible.Focused integration checks support this interface update. They do not replace the underlying builds' assurance records or certify the effectiveness of their controls.\n    \n      This integrationWhat was checkedPreservation of all 140 original matrix cells.Ten explicit not-assessed cells in the additional legacy column.Deterministic output, recorded outcomes and internal destinations.Responsive rendering, navigation, filters and keyboard interaction.Check receipts accompany the candidate. The original inventory's validation and panel records remain historical evidence.\n      InterpretationWhat the checks establishThe retained inventory can be reproduced, its evidence can be followed and its current interface can be reviewed.An earlier panel did not review this redesigned layout. No new blind panel or assurance cycle is claimed for this UI update.A recorded artifact can carry failed, blocked, deferred, open or historical results. Those states remain visible.\n    \n    Claim Integrity / Current scopeCompleted checks retain their boundaries.The current checklist records 152 passes and six N/A requirements. All applicable fixture variants pass, and the second derivation matched all 22,173 published cells.The chart review and restricted four-seat simulated panel are complete, with six fixes and no open actionable findings. Simulated readers on one model service and workstation do not establish certified blindness or human usability.The snapshot has no live edge. Scheduled operation is N/A; real public readback becomes required at publication. The original historical outcomes remain preserved.Read the Claim Integrity case study ↗\n  \n\n  \n    Build forwardWhat a next iterationcould establish.These are future investigations, not work represented as completed in this inventory.\n    01 / Earlier buildsWhich older artifacts meet the additional definition?Inspect the earlier candidate artifacts under an explicit scope. Presence or absence needs evidence; it cannot be inferred from the old fourteen columns.02 / Future candidateDetection evaluation.Outside the current test matrix for all eleven builds. Future work could establish independent custody, a complete held-out fault roster, clean opportunities and timing-aware scoring.The historical unblinded attempt met must-catch in 20/26 represented classes, with six missed targets and ten unrepresented classes. These exploratory results do not establish final-control effectiveness.Read the future candidate and retained context ↗\n  \n\n  Explore the workChoose a cell.Read what it supports.Open Build by Build ↗Build repository ↗About Cascadia ↗\n  Independent portfolio projects, not client work. Synthetic data is labeled by the build that uses it. No score or business-performance claim is inferred from this inventory."
+    "text": "Legal Operations Analytics\n\n\n\n\nA frozen bankruptcy research database, a public court docket, and two professional task-code vocabularies — three sources, three owners, none sharing an identifier. A stated, published rule resolves 9 of 25 caption-to-database firm pairs; the other 16 are reported with the reason they didn’t match, not dropped. The acquisition itself is reported at its actual state, not its finished one: 48 of 216 eligible cases searched so far.\nThree systems, one firm, no shared key"
   },
   {
-    "objectID": "projects/cascadia-controltower.html",
-    "href": "projects/cascadia-controltower.html",
-    "title": "Cascadia Control Tower",
-    "section": "",
-    "text": "Supply Chain / Distribution-Centre Governance\n\n\n\n\nA distribution centre reports 94% fill rate to Operations, 92% to the merchant team and 87% to Finance. Three numbers, three teams, all arithmetically correct, none reconciled. Meanwhile the thing actually costing money is invisible in all three — an order split across two nodes still counts as filled. This module certifies one definition, prices the leak, and shows why no single split threshold works across two banners.\nFill Rate & Split Cost"
+    "objectID": "projects/cascadia-fee-examiner.html#overview",
+    "href": "projects/cascadia-fee-examiner.html#overview",
+    "title": "Cascadia Fee Examiner",
+    "section": "Overview",
+    "text": "Overview\nA fee examiner is the officer a bankruptcy court appoints to review what the professionals actually billed the estate — a cost record the examiner did not produce, checked against vocabularies the examiner did not write. This module takes that posture and builds the spine underneath it: a frozen copy of the Florida-UCLA-LoPucki Bankruptcy Research Database, fee applications and fee orders pulled from the public docket through CourtListener’s RECAP archive, and two professional task-code vocabularies — the ABA’s 1997 UTBMS code set and the U.S. Trustee’s Appendix B categories. Three sources, three owners, and none of them shares an identifier with another.\nEvery other module in this portfolio proves a spine can be built from one source, or from sources that already share a key. This is the first to resolve identity where no key exists at all — the same firm named one way in an academic database’s editorial record and another way in a court filing’s caption, with nothing but the text itself to join them on. The answer here is not a similarity score. It is a stated, auditable rule, written down before a single row was resolved, plus a policy of publishing what the rule cannot resolve rather than dropping it or guessing at it.\nThe population is 216 large, public-company Chapter 11 cases filed under the U.S. Trustee’s Appendix B fee guidelines. 48 have been searched against the docket archive so far; the rest are not “uncovered” — they are not yet searched, and the module keeps those two claims apart rather than letting one stand in for the other."
   },
   {
-    "objectID": "projects/cascadia-controltower.html#the-problem",
-    "href": "projects/cascadia-controltower.html#the-problem",
-    "title": "Cascadia Control Tower",
-    "section": "The problem",
-    "text": "The problem\nFill rate sounds like one number. It is at least three, and the supply-chain discipline has never settled which one it means — published guidance says plainly that there is no agreed OTIF formula, because the calculation depends on which point of view you are measuring and the level at which the data is stored.\nSo three teams compute three different things from one dataset and each is right:\n\n\n\n\n\n\n\n\n\n\nMetric\nValue\nRead by\nThe question it answers\n\n\n\n\nUnit fill\n94.3%\nOperations\nHow much of the demand did we move?\n\n\nLine fill\n91.6%\nMerchandising\nHow much of the assortment could we serve?\n\n\nOrder fill\n87.2%\nFinance\nDid the customer get what they asked for?\n\n\n\n\nOrder fill is arithmetically the lowest of the three in every period, because an order counts as filled only if every line in it is. The gap between the most forgiving definition and the strictest is 7.0 points — wide enough that Operations can report service improving while Finance reports it flat, both correctly, and the meeting resolves nothing.\nThe second problem is worse, because nothing on that list measures it. An order split across two fulfilment nodes still counts as filled on all three definitions. It is 100% filled, on time, in full — and it costs roughly a second parcel to ship."
+    "objectID": "projects/cascadia-fee-examiner.html#why-this-stack",
+    "href": "projects/cascadia-fee-examiner.html#why-this-stack",
+    "title": "Cascadia Fee Examiner",
+    "section": "Why This Stack",
+    "text": "Why This Stack\nPython’s standard library, plus two dependencies. csv, json, hashlib, re, pathlib and a handful of others do the conforming. The only third-party packages anywhere in the build are requests, to pull from the RECAP API under its own rate limit, and Playwright, to render the published charts through headless Chromium — the same renderer that produced the images the blind reading panel saw.\nThere is deliberately no database. The frozen spine is 1,218 cases; the acquisition has retrieved 63 documents so far. At that scale a warehouse is scaffolding around a problem that was never about row count — every artifact is a flat CSV or JSON file, hash-verified where it is frozen and rebuilt from scratch where it is live. The hard part was never fitting the data anywhere; it was that three sources describing the same events do not agree on what to call them."
   },
   {
-    "objectID": "projects/cascadia-controltower.html#the-analytical-payload",
-    "href": "projects/cascadia-controltower.html#the-analytical-payload",
-    "title": "Cascadia Control Tower",
-    "section": "The analytical payload",
-    "text": "The analytical payload\nThe definitional gap and the economic leak are the same phenomenon. Fill rate looks healthiest exactly where splitting is worst, because splitting is how the network achieves fill.\nThat is easy to assert and hard to prove, so the simulation records, for every order, what the same order against the same inventory position would have shipped if splitting were forbidden — the best any single node could have done, evaluated before the real allocation commits. Splitting buys 2.65 points of unit fill. Without that counterfactual the claim is rhetoric; with it, the governance decision has a price.\nShortfall and splitting turn out to be two symptoms of one condition — inventory fragmented relative to what customers put in a basket. Slow-moving styles are ranged at two nodes rather than six, so a basket containing one either reaches for a second node or goes short:\n\n\n\n\nSKU velocity band\nShips short\nUses more than one node\n\n\n\n\nA · fast\n4.4%\n4.2%\n\n\nB · mid\n8.4%\n10.2%\n\n\nC · slow\n9.5%\n17.1%\n\n\n\n\nAnd the same rule produces different economics by banner. The dollar cost of a split barely differs — $5.64 in the off-price banner, $5.18 in the premium one. Its consequence differs by more than three times, because it is charged against a margin that differs by more than three times:\n\nOff-Main (off-price): 12.1% of the gross margin on the order\nAlder & Vance (premium): 3.6%\n\nThere is therefore no single correct split threshold. Any network-wide rule is simultaneously too aggressive for one banner and too permissive for the other. That is a governance finding, not a modelling inconvenience."
+    "objectID": "projects/cascadia-fee-examiner.html#architecture",
+    "href": "projects/cascadia-fee-examiner.html#architecture",
+    "title": "Cascadia Fee Examiner",
+    "section": "Architecture",
+    "text": "Architecture\nLoPucki Bankruptcy Research Database (frozen, hash-verified) → subject-matter exclusion → Appendix B-era filter → resumable RECAP acquisition → UTBMS/USTP crosswalk + entity resolution → fee-award reconciliation attempt → static ECharts, rendered by Playwright.\n\nFreeze. The BRD Cases table is pulled once and verified by SHA-256 against the frozen copy on every build. The as-of date, 2023-01-12, is the publisher’s own release date, not a retrieval date. 1,218 cases sit in the snapshot; 95 are excluded at an industry-code test before any measure runs, because no telecommunications debtor is analysed in this module; 216 fall inside the Appendix B era that makes fee data reachable at all.\nAcquire. A resumable pull against CourtListener’s RECAP archive, bounded by a 50-requests-per-hour limit on either credential tier. 48 of 216 cases have been searched; 168 have not — reported as not yet searched, a different claim from not covered, never conflated with it. 6 searched cases were truncated at a page cap and are excluded from the reach rates rather than counted as complete.\nConform. Two independent resolution problems, run separately. The first crosswalks the ABA’s 1997 UTBMS task-code set against the U.S. Trustee’s Appendix B categories — 9 of 22 categories match exactly, 8 are renamed only, 2 are broader in Appendix B, and 3 have no UTBMS counterpart at all. The Trustee’s own adoption notice claims all but one of seven older categories carried forward; this build tested that claim instead of repeating it, and named the one: Reporting. The second resolves firm identity between the database’s editorial name and the docket caption’s filer string, by the rule below.\nReconcile. Fee applications are checked against fee orders on the same docket. None have paired cleanly yet — every unpaired row states which of three reasons stopped it, down to confirming that a missing order is a coverage gap in the public archive, not a parsing failure.\nPublish. Three independent gates must pass before anything renders; render_charts.py then drives headless Chromium to produce the static charts."
   },
   {
-    "objectID": "projects/cascadia-controltower.html#the-resolution",
-    "href": "projects/cascadia-controltower.html#the-resolution",
-    "title": "Cascadia Control Tower",
-    "section": "The resolution",
-    "text": "The resolution\nCertify order fill as the service number. Retain line and unit fill as explicitly exploratory, with the reason stated. Add split rate to the same register, so the cost of achieving fill sits next to the fill.\nCertification is not a ranking. An exploratory metric is not a bad metric; it is one the business has agreed not to run on. Retaining the other two definitions and labelling them is the governance act — deleting them would move the disagreement rather than resolve it.\nThe register carries eleven metrics, eight certified. It is generated from the meta blocks on the dbt models that compute the metrics — the same file that defines their tests. Nothing is typed twice, and a --check mode fails the build if a definition drifts from the model behind it. A hand-typed register is documentation; a generated one is engineering."
+    "objectID": "projects/cascadia-fee-examiner.html#headline-skill-resolving-firm-identity-and-publishing-what-it-cant",
+    "href": "projects/cascadia-fee-examiner.html#headline-skill-resolving-firm-identity-and-publishing-what-it-cant",
+    "title": "Cascadia Fee Examiner",
+    "section": "Headline Skill: Resolving Firm Identity, and Publishing What It Can’t",
+    "text": "Headline Skill: Resolving Firm Identity, and Publishing What It Can’t\nThe differentiator is not that two names got matched. It is that the rule was written down before a single row was resolved, and that a near-100% match rate is treated as a warning sign rather than a win.\nThe rule. A candidate pair matches when the database’s short, editorial firm name is a token subset of the docket caption’s longer, formal name — never a similarity score, and never a single shared token unless that token is the database name’s only token and it is unique across every candidate caption on that docket. Both sides are normalized first: lowercased, accents stripped, “&” expanded to “and,” entity suffixes dropped (LLP, LLC, PC, Ltd…), role words dropped (attorneys, counsel, debtors, committee…).\nThe result, and what happens to the rest. 9 of 25 caption-to-database pairs resolve. The other 16 are written to a named file with a stated reason, not discarded — most often that the database recorded only the lead firm on a case where the docket caption names a co-counsel, local, or conflicts firm the database never captured. They are one shared mechanism so far, not sixteen distinct diagnoses; telling them apart by actual cause is recorded as the resolver’s own next build. A hand-authored override file exists for pairs the rule itself cannot reach — built, and unused: 0 overrides in the current run.\nPublishing the miss is the point. The module’s own governance record states the anti-goal directly: a match rate near 100% would be evidence the rule is too loose, not that the data is clean."
   },
   {
-    "objectID": "projects/cascadia-controltower.html#what-was-built",
-    "href": "projects/cascadia-controltower.html#what-was-built",
-    "title": "Cascadia Control Tower",
-    "section": "What was built",
-    "text": "What was built\nPython generator → DuckDB star schema → dbt Core → static ECharts page.\n\nA seeded generator, 24 months, 379,979 orders across 621,942 lines and six nodes. Same seed, same content hash — re-checked on every validation run.\nInventory held at style and size, which is what lets the three fill rates differ at all. Size brokenness is the commonest reason a real retail line ships incomplete; model stock at style level and every line becomes all-or-nothing.\nNo order is ever labelled “split.” An order splits when the allocator cannot satisfy every line from one node and reaches for a second. The classification is an observed consequence of a documented rule, and the validation suite re-derives it from the shipments alone.\ndbt Core on DuckDB — 6 staging views, 9 marts, 69 data tests.\nA static page with ECharts vendored and the dataset inlined. No build step and no part of the page makes a network call. It is the durable artifact and survives the warehouse being switched off."
+    "objectID": "projects/cascadia-fee-examiner.html#validation",
+    "href": "projects/cascadia-fee-examiner.html#validation",
+    "title": "Cascadia Fee Examiner",
+    "section": "Validation",
+    "text": "Validation\nThree independent gates, run separately from the scripts they check, and all three currently pass. One re-asserts the snapshot’s hash, confirms every file the freeze depends on is actually tracked by git rather than silently ignored, checks the output schema for an added as well as a forbidden column, and re-runs the subject-matter exclusion against the real output instead of trusting the run that produced it. A second is the same freeze-integrity script every Cascadia module carries, byte-identical by design. A third re-derives every published cell down a path implemented separately from the build — indexed and aggregated in a different order, so one bug cannot reproduce itself in both places.\nThe reconciliation check found something more interesting than a clean pass. Crossfooting a document’s two exhibits — its timekeeper table against its category summary — should confirm they describe the same hours. Run against the documents where both exhibits parsed, it found zero comparable, zero tied, and every one not comparable, for a stated reason: a final application’s category summary runs cumulative across the whole case, while its timekeeper table covers one billing period, and forcing those two into agreement would have been the wrong answer, not a passing check.\nThen a blind reading panel read the rendered charts. Four seats, seeing only the five published chart images — no build notes, no source data, no brief, and no access to each other. They filed 15 findings. Every one was dispositioned on its own evidence: 9 fixed in the chart source; 2 that the panel had accepted with a stated reason were overridden into a real revision after the underlying data was checked directly; 1 resolved by a reclassification check neither the panel nor the original build could run; 3 rejected as filed.\nAaron then read the shipped rendering directly, in two further rounds the panel had no part in. The first caught what a fixed disposition list cannot: one chart’s court codes were unreadable to a reader who does not already have bankruptcy court abbreviations memorized, and three separate charts had each scaled their axis to a full category or pair count rather than to the tallest bar, leaving most of the plotted area empty. Both were fixed. The second round simplified further, dropping the unreadable court code from its chart entirely rather than only relabeling it."
   },
   {
-    "objectID": "projects/cascadia-controltower.html#three-real-anchors-and-what-they-can-honestly-claim",
-    "href": "projects/cascadia-controltower.html#three-real-anchors-and-what-they-can-honestly-claim",
-    "title": "Cascadia Control Tower",
-    "section": "Three real anchors, and what they can honestly claim",
-    "text": "Three real anchors, and what they can honestly claim\n\n\n\n\n\n\n\n\n\nAnchor\nSource\nWhat it constrains\n\n\n\n\nLabor\nBLS OEWS May 2025, SOC 53-7062, Seattle-Tacoma-Bellevue\nEvery labor dollar costed at a real published wage — $22.95/hr median — across the percentile spread, not a median alone\n\n\nInventory\nUS Census MRTS, department stores, 1992–2026\nThe network runs at 0.97 months of stock against a sector band of 2.03–3.64\n\n\nP&L\nSEC EDGAR XBRL — Macy’s, Kohl’s, Dillard’s\nDC operating cost at 6.83% of shipped sales against a peer SG&A range of 23.7–39.0%\n\n\n\n\nTwo of the three audits bound the model rather than matching it, and the page says so. Census inventories cover entire department stores, most of whose stock sits on selling floors this module never simulates — so sitting below the band is the correct answer, not a miss. Fulfilment cost is not separately disclosed by any public department store; it sits inside SG&A alongside stores, marketing and corporate. Both are weaker claims than a match, and stating that is the point.\nAn audit that cannot fail is not an audit. Each is a pure function of measured numbers, so the suite hands each one deliberately wrong values and confirms it trips — inventory inflated past the sector band, seasonality flattened, cost inflated past peer SG&A, cost cut to a rounding error, splits made uniform, concentration reversed. All six trip, and that result is recorded next to the real one."
+    "objectID": "projects/cascadia-fee-examiner.html#the-module",
+    "href": "projects/cascadia-fee-examiner.html#the-module",
+    "title": "Cascadia Fee Examiner",
+    "section": "The Module",
+    "text": "The Module\nFive charts, read against a health surface generated by the same gates that must pass before anything publishes — nothing on the page is restated by hand.\n\nCoverage by court — a ranked bar chart, one bar per court searched so far, reach from 0% to 100%. It carries one claim only: of the cases searched, how many returned at least one retrievable document. It says nothing about the cases not yet searched, and does not let a reader confuse the two.\nVocabulary crosswalk — UTBMS against Appendix B, across four categories: exact, renamed, broader, and no counterpart at all.\nFirm-identity resolution — the 9 resolved pairs against the 16 that are not, all sharing one stated mechanism rather than sixteen separate diagnoses.\nStaffing split — a single fee application’s own hours and fees, by role. A reading-panel question changed this chart: it reads as one document’s internal split, not a sampled pattern, because the other two in-scope filings contribute only a pooled paraprofessional line.\nAward reconciliation — zero of eleven applications paired against what the court actually allowed, broken out by which of three reasons stopped each one. A follow-up check, prompted by the same panel question, confirmed the largest reason is a coverage gap in the public archive rather than a parser miss: the classifier found dozens of order-shaped docket entries correctly identified across the underlying dockets, every one marked unavailable — nobody has purchased and uploaded the document.\n\nWhat it refuses to publish, and why. Total fees per case — the archive holds a minority of applications for most cases, so a total would sum an unknown fraction and read as complete. Anything at per-timekeeper grain — no per-person row exists anywhere in the pipeline; aggregation happens before anything is written. Anything cut by debtor identity — no output carries a party column. Awarded amounts as an input to any other measure — they are the reconciliation’s answer key, and an answer key used as an input stops being a check."
   },
   {
-    "objectID": "projects/cascadia-controltower.html#validation-a-blind-reading-panel",
-    "href": "projects/cascadia-controltower.html#validation-a-blind-reading-panel",
-    "title": "Cascadia Control Tower",
-    "section": "Validation: a blind reading panel",
-    "text": "Validation: a blind reading panel\nThe portfolio’s visualization standard requires that charts be read by people who do not know the finding before they ship. A four-seat panel ran blind against this module. The seats saw seven rendered chart images by absolute path and were told those files were the only thing they could open — no brief, no build notes, no source data, no surrounding prose, and no statement of the intended finding. They ran in parallel and could not see each other’s returns.\nThe roster is cast from the decision the module serves, not from a template:\n\n\n\n\n\n\n\n\nSeat\nWhy this seat exists\n\n\n\n\nDirector of DC Operations, 16 yrs\nOwns the service number the decision would certify, and whether what drags it down is inside his four walls or upstream in inventory placement\n\n\nDirector of Supply Chain Finance, 11 yrs\nOwns the margin the service costs and sets the threshold. Tests every cost for whether it is incremental cash\n\n\nVP Merchandise Planning, off-price banner, 19 yrs\nThe banner the threshold lands hardest on — and deliberately the room’s least analytics-literate real reader\n\n\nVisualization reader\nCanvas only. No tables, no arithmetic. Judges whether the picture carries the claim\n\n\n\n\nEach returned four fixed items per chart: what they would say about it an hour later, one number they would quote and where on the canvas they got it, the question they would ask, and what they went looking for and could not find.\nThey returned 25 findings. 20 were dispositioned as defects, 13 fixed, 7 accepted with reasons recorded, 5 rejected as preferences. These charts had already been corrected once — and four in five of the panel’s defects were still uncaught.\nThree of them invalidated a headline, and none was visible to any automated check:\n\nA title claimed “the same $5.46 second parcel.” It is not the same: $5.64 and $5.18 are, and $5.46 is the blend of them. All three domain seats independently distrusted the figure — the merchant seat said she had “been handed the bad end of an average.” She was right, and the title now names both.\nA chart’s headline turned on which of two fulfilment centres was “primary,” and the chart never said. Against one the claim was true; against the other it was false. The truth of the headline rested on a fact the picture withheld.\nA “dips in the same season” claim compared against a series that was never drawn. The real month-of-year comparison was already in the data and already being tested against — it just was not on the canvas. It is now.\n\nThe strongest signal was convergence rather than eloquence. All three domain seats independently refused to repeat one chart’s finding until someone told them whether one fulfilment network against whole department-store companies was like-for-like. The page already answered them, clearly and correctly — in the prose, not on the chart. The disclosure existed; the chart was silent about something the page knew.\nThat is the value of the exercise, and it is why the panel is worth its cost: nothing about the analysis was wrong. What was wrong was what a reader could see."
+    "objectID": "projects/cascadia-fee-examiner.html#roadmap",
+    "href": "projects/cascadia-fee-examiner.html#roadmap",
+    "title": "Cascadia Fee Examiner",
+    "section": "Roadmap",
+    "text": "Roadmap\n\nContinue the acquisition: 168 of 216 cases remain unsearched, bound by a 50-requests-per-hour limit. A quarterly coverage re-check is designed but not yet scheduled to run on its own.\nClassify the 16 unresolved firm pairs by actual cause — an abbreviation mismatch reads very differently from a firm the database never recorded at all — rather than the single shared mechanism they currently publish under.\nExtend entity resolution to debtor entities filed under one lead case, which this build does not attempt."
   },
   {
-    "objectID": "projects/cascadia-controltower.html#honest-limits",
-    "href": "projects/cascadia-controltower.html#honest-limits",
-    "title": "Cascadia Control Tower",
-    "section": "Honest limits",
-    "text": "Honest limits\n\nThe operational data is invented. Every fill rate, split rate and dollar describes a simulation. The generator is not evidence about the world.\nTwo of the three realism audits bound rather than match, for scope reasons stated above and on the page.\nThe counterfactual is modelled, not measured. It is registered as exploratory and must never be reported as achieved service.\nThe calibration source is not named, and that costs reproducibility. Scale and mix parameters draw on one real department-store operator’s published filings; that filer is never named, so this one input is attested rather than reproducible. The three realism audits deliberately do not depend on it.\nReturns and reverse logistics are excluded on purpose — the largest documented cost in the research, and the natural Phase 2.\nA calibration target was missed and is reported missed, with the three ways of forcing it that were tried and rejected.\nThe shipping render has not itself been panelled. The panel read the previous version; the thirteen fixes made in response are author work, unread by anyone blind.\nThere is no live BigQuery or Looker Studio view. The warehouse ships as DuckDB. Said plainly rather than implied by omission."
-  },
-  {
-    "objectID": "projects/cascadia-controltower.html#tech-stack",
-    "href": "projects/cascadia-controltower.html#tech-stack",
-    "title": "Cascadia Control Tower",
+    "objectID": "projects/cascadia-fee-examiner.html#tech-stack",
+    "href": "projects/cascadia-fee-examiner.html#tech-stack",
+    "title": "Cascadia Fee Examiner",
     "section": "Tech Stack",
-    "text": "Tech Stack\n\nPython pandas DuckDB dbt Core Star Schema Apache ECharts Static HTML / JS WCAG 2.2 AA target (unverified) GitHub Pages Git"
+    "text": "Tech Stack\n\nPython requests Playwright Apache ECharts Flat CSV / JSON Static HTML / JS GitHub Pages Git"
   },
   {
-    "objectID": "projects/cascadia-controltower.html#disclosure",
-    "href": "projects/cascadia-controltower.html#disclosure",
-    "title": "Cascadia Control Tower",
+    "objectID": "projects/cascadia-fee-examiner.html#disclosure",
+    "href": "projects/cascadia-fee-examiner.html#disclosure",
+    "title": "Cascadia Fee Examiner",
     "section": "Disclosure",
-    "text": "Disclosure\nEvery order, style, size, shipment, labor hour and dollar in this module is synthetic, produced by a seeded generator committed to the repository. Alder & Vance and Off-Main are invented banners of an invented operator, and no real company is the subject of this analysis. The three public datasets that constrain the generator — BLS OEWS wages, US Census MRTS retail inventories, and the SEC EDGAR XBRL filings of Macy’s, Kohl’s and Dillard’s — are real, and are named wherever they are used; they serve as external benchmarks, not as subjects. Independent portfolio project, not affiliated with or endorsed by any company, and not based on any non-public information. It illustrates a distribution-centre governance design on invented operational data only."
+    "text": "Disclosure\nBuilt from three public sources: the Florida-UCLA-LoPucki Bankruptcy Research Database, used under its published attribution terms; fee applications and fee orders retrieved from the federal courts’ public dockets via CourtListener’s RECAP archive; and two public task-code vocabularies — the U.S. Trustee’s Appendix B categories and the American Bar Association’s UTBMS code set, reproduced by the LEDES Oversight Committee with the ABA’s permission.\nNo natural person’s name appears anywhere on the page or in the module’s data — not a timekeeper, not an attorney of record, not a judge — and no telecommunications debtor is analysed; that exclusion runs at the spine, before any measure, on an industry-code test rather than a name match. Nothing here is legal advice.\nIndependent portfolio project."
   },
   {
-    "objectID": "projects/cascadia-controltower.html#links",
-    "href": "projects/cascadia-controltower.html#links",
-    "title": "Cascadia Control Tower",
+    "objectID": "projects/cascadia-fee-examiner.html#links",
+    "href": "projects/cascadia-fee-examiner.html#links",
+    "title": "Cascadia Fee Examiner",
     "section": "Links",
-    "text": "Links\n\nFill Rate & Split Cost — seven charts, the certified metric register, and the realism audits\nBuild Repository — generator, dbt project, validation suite, and the governance documents\nAbout Cascadia"
+    "text": "Links\n\nThree systems, one firm, no shared key — the live module: five charts, the health surface, and what it refuses to publish\nBuild Repository — the source register, the entity-resolution rule, the reading-panel disposition, and the three validation gates\nAbout Cascadia"
+  },
+  {
+    "objectID": "projects/cascadia-staffing.html",
+    "href": "projects/cascadia-staffing.html",
+    "title": "Cascadia Staffing",
+    "section": "",
+    "text": "Healthcare / Staffing Marketplace Analytics\n\n\n\n\n21 million daily staffing records across 14,362 U.S. nursing facilities — contract vs. employee hours by role, per facility, per day — answering how big the contingent-labor market is, where it concentrates, and why demand is unplannable."
+  },
+  {
+    "objectID": "projects/cascadia-staffing.html#overview",
+    "href": "projects/cascadia-staffing.html#overview",
+    "title": "Cascadia Staffing",
+    "section": "Overview",
+    "text": "Overview\nA marketplace-labor analytics stack built on the CMS Payroll-Based Journal (PBJ) Daily Nurse Staffing dataset — the auditable, payroll-derived record of every U.S. skilled nursing facility’s daily staffing. It applies the Cascadia approach to workforce economics: the employee-vs-contract labor mix, staffing volatility, and coverage shortfall against a published federal benchmark. It is also the portfolio’s most explicit KPI governance showcase: one certified definition per metric, and every headline number validated twice."
+  },
+  {
+    "objectID": "projects/cascadia-staffing.html#business-problem",
+    "href": "projects/cascadia-staffing.html#business-problem",
+    "title": "Cascadia Staffing",
+    "section": "Business Problem",
+    "text": "Business Problem\nHealthcare staffing marketplaces exist because facilities can’t fully staff with employees: demand swings day to day, weekends run structurally short, and the gap gets filled with expensive agency labor. Those are measurable claims — PBJ records contract and employee hours separately, by role, for every facility-day. This build quantifies the market a staffing marketplace actually serves: how much labor is contingent, where reliance concentrates, how volatile daily demand is, and how often facilities run below expected staffing."
+  },
+  {
+    "objectID": "projects/cascadia-staffing.html#architecture",
+    "href": "projects/cascadia-staffing.html#architecture",
+    "title": "Cascadia Staffing",
+    "section": "Architecture",
+    "text": "Architecture\nLocal SQL Server star schema → Power BI import model — no cloud lakehouse; the modeling and governance discipline lives in the schema and the certified-measures layer.\nSource layer: CascadiaStaffing SQL Server star schema — 4 dimension tables + 2 fact tables.\n\nfact_staffing_day_role (21,140,864 rows, grain: facility × day × role × labor type, CY2025 Q4)\nfact_facility_day (1.32M rows, grain: facility × day) — added deliberately so census counts once per facility-day, making a 16× double-counting error structurally impossible rather than relying on measure authors to avoid it\n\nStaging: a Python raw → clean layer — Windows-1252 → UTF-8 decoding, UNPIVOT of the employee/contract hour pairs into a labor-type dimension, dedup on provnum × workdate, and suppression flags; suppressed hours stay NULL and are never zero-filled.\nSemantic model + report: Power BI import mode — a dedicated certified-measures layer where every KPI has exactly one definition, written into the measure itself. Page 1 (“The Contingent-Labor Market”) is built, validated, and shown below."
+  },
+  {
+    "objectID": "projects/cascadia-staffing.html#data-sources",
+    "href": "projects/cascadia-staffing.html#data-sources",
+    "title": "Cascadia Staffing",
+    "section": "Data Sources",
+    "text": "Data Sources\n\n\n\n\n\n\n\n\n\nSource\nType\nRows\nNotes\n\n\n\n\nCMS PBJ Daily Nurse Staffing\nFederal (CMS)\n1.32M raw facility-days → 21.1M modeled\nCY2025 Q4 · 14,362 facilities × 92 days · employee/contract hours unpivoted into a labor-type dimension across 8 nursing roles\n\n\n\nAttribution: CMS Payroll-Based Journal Daily Nurse Staffing — public domain federal data, derived from facility payroll submissions."
+  },
+  {
+    "objectID": "projects/cascadia-staffing.html#headline-skill-kpi-governance-on-real-data",
+    "href": "projects/cascadia-staffing.html#headline-skill-kpi-governance-on-real-data",
+    "title": "Cascadia Staffing",
+    "section": "Headline Skill: KPI Governance on Real Data",
+    "text": "Headline Skill: KPI Governance on Real Data\nPBJ has honest traps, and the build models them instead of papering over them:\n\nA null is not a zero. Suppressed/unreported hours stay NULL and are never zero-filled; 65% of fact rows are real reported zeros, and merging the two would silently corrupt the contract-labor ratio.\nUndefined means undefined. 351 facility-days report zero residents; hours-per-resident-day is excluded there — with an on-page exclusion counter — rather than divided into a fake zero.\nKill the trap structurally. Daily census arrives denormalized across 16 rows per facility-day; naive summation overstates resident-days by exactly 16× and still looks plausible on a chart. A facility-day grain table removes the mistake by design.\nOne definition per number. Every KPI card traces to a single certified measure with its definition stated on the page and embedded in the model.\nValidate twice. Every headline number was cross-checked against independent T-SQL run directly on the warehouse — and the state-level results reproduce independently published research (Vermont’s contract share matches LTCCC’s Q1 2025 figure to within a tenth of a point).\n\n\nKey Findings (CY2025 Q4)\n\n5.25% of all direct-care hours are contract labor — roughly double the ~3% pre-pandemic baseline, but well down from the ~11% peak of 2022: facilities are actively unwinding expensive agency contracts.\nThe average is not the market. State-level contingent reliance spans ~1% (Alabama) to ~24% (Vermont) — a marketplace’s demand lives in that tail, not the mean.\nLicensed-nurse scarcity shows up in the mix: contingent share is 5.98% for nurse roles vs 4.78% for aide roles.\nDaily demand is unplannable: the median facility’s total care hours swing ±10% day to day (coefficient of variation of daily hours).\n36.4% of facility-days run below the CMS ~3.48 total-nurse HPRD reference — even though the national average (3.76) clears it. Average adequate, distribution broken.\nA structural weekend cliff: staffing drops from 3.93 to 3.34 hours per resident-day every weekend — a recurring 15% shortfall."
+  },
+  {
+    "objectID": "projects/cascadia-staffing.html#the-report",
+    "href": "projects/cascadia-staffing.html#the-report",
+    "title": "Cascadia Staffing",
+    "section": "The Report",
+    "text": "The Report\n\n\n\nThe Contingent-Labor Market page — Power BI. Certified KPI cards for contingent penetration, staffing volatility, facility-days below expected staffing, and total nurse HPRD; contingent penetration by state; the weekend coverage cliff; and a data-quality footnote stating each metric’s certified definition."
+  },
+  {
+    "objectID": "projects/cascadia-staffing.html#opportunities-for-future-enhancements",
+    "href": "projects/cascadia-staffing.html#opportunities-for-future-enhancements",
+    "title": "Cascadia Staffing",
+    "section": "Opportunities for Future Enhancements",
+    "text": "Opportunities for Future Enhancements\n\nA Facility Explorer page for drill-down by facility, state, and role.\nAdditional PBJ quarters to extend the contingent-labor trend over time."
+  },
+  {
+    "objectID": "projects/cascadia-staffing.html#tech-stack",
+    "href": "projects/cascadia-staffing.html#tech-stack",
+    "title": "Cascadia Staffing",
+    "section": "Tech Stack",
+    "text": "Tech Stack\n\nSQL Server 2025 T-SQL Python CMS PBJ Data Power BI DAX Semantic Model (PBIP) PowerShell"
+  },
+  {
+    "objectID": "projects/cascadia-staffing.html#links",
+    "href": "projects/cascadia-staffing.html#links",
+    "title": "Cascadia Staffing",
+    "section": "Links",
+    "text": "Links\n\nBuild Repository — SQL DDL, Python acquisition/staging, one-command reproducible build (run_build.ps1), KPI validation scripts\nPower BI Handoff Doc — schema, validated row counts, and the data traps documented for the semantic-model layer\nAbout Cascadia"
+  },
+  {
+    "objectID": "projects/cascadia-pharmacy.html",
+    "href": "projects/cascadia-pharmacy.html",
+    "title": "Cascadia Pharmacy",
+    "section": "",
+    "text": "Healthcare / Pharmacy Analytics\n\n\n\n\nTurning messy federal public data — CMS Part D suppressed cells, CDC VaxView age-band mismatches — into a clean star schema and an interview-ready GLP-1 growth story."
+  },
+  {
+    "objectID": "projects/cascadia-pharmacy.html#overview",
+    "href": "projects/cascadia-pharmacy.html#overview",
+    "title": "Cascadia Pharmacy",
+    "section": "Overview",
+    "text": "Overview\nA pharmacy-growth analytics stack built on real public data — CMS Medicare Part D drug spending and CDC adult immunization coverage — applying the Cascadia approach to healthcare. It’s also a deliberate showcase of cleaning messy, incomplete real-world data."
+  },
+  {
+    "objectID": "projects/cascadia-pharmacy.html#business-problem",
+    "href": "projects/cascadia-pharmacy.html#business-problem",
+    "title": "Cascadia Pharmacy",
+    "section": "Business Problem",
+    "text": "Business Problem\nTwo of the biggest growth areas in retail pharmacy are GLP-1 medications and immunization services. Both questions — where is GLP-1 spend going, and where are the immunization coverage gaps — live in public datasets that are real, valuable, and genuinely messy."
+  },
+  {
+    "objectID": "projects/cascadia-pharmacy.html#architecture",
+    "href": "projects/cascadia-pharmacy.html#architecture",
+    "title": "Cascadia Pharmacy",
+    "section": "Architecture",
+    "text": "Architecture\nLocal SQL Server star schema → Power BI — a personal-scale build on public data, with no cloud lakehouse in the loop.\nSource layer: CascadiaRx SQL Server star schema — 5 dimension tables + 2 fact tables.\n\nfact_partd_drug_spend (339 rows, grain: drug × year 2020–2024, CMS Part D data)\nfact_immunization_coverage (24,596 rows, grain: vaccine × geography × demographic × season, CDC VaxView)\n\nStaging: a Python raw → clean layer — currency-string parsing, drug-name normalization, and suppression handling; suppressed values are flagged, never zero-filled.\nSemantic model + report: Power BI — the GLP-1 Growth Story page. An Immunization Coverage & Access page is a planned enhancement."
+  },
+  {
+    "objectID": "projects/cascadia-pharmacy.html#data-sources",
+    "href": "projects/cascadia-pharmacy.html#data-sources",
+    "title": "Cascadia Pharmacy",
+    "section": "Data Sources",
+    "text": "Data Sources\n\n\n\n\n\n\n\n\n\nSource\nType\nRows\nNotes\n\n\n\n\nCMS Medicare Part D Spending by Drug\nFederal (CMS)\n14,536 raw → 339 filtered\nWide-format CSV, 2020–2024 annual columns; filtered to antidiabetic/obesity drug classes\n\n\nCDC FluVaxView\nFederal (CDC / Socrata)\n100K raw → 24,596 filtered\nAdult flu vaccination coverage by state × age × season\n\n\nCDC RSVVaxView\nFederal (CDC)\nTBD\nAdult RSV coverage — planned enhancement\n\n\nCDC COVIDVaxView\nFederal (CDC)\nTBD\nAdult COVID coverage — planned enhancement\n\n\n\nAttribution: - CMS Part D data: Centers for Medicare & Medicaid Services — public domain federal data. - CDC VaxView: Centers for Disease Control and Prevention — public domain federal data."
+  },
+  {
+    "objectID": "projects/cascadia-pharmacy.html#headline-skill-cleaning-messy-incomplete-data",
+    "href": "projects/cascadia-pharmacy.html#headline-skill-cleaning-messy-incomplete-data",
+    "title": "Cascadia Pharmacy",
+    "section": "Headline Skill: Cleaning Messy & Incomplete Data",
+    "text": "Headline Skill: Cleaning Messy & Incomplete Data\nReal government data isn’t clean: CMS suppresses small-cell counts (blanks/asterisks), spend arrives as currency strings, drug names vary in casing, and CDC suppresses or flags unstable estimates for small samples. The pipeline preserves that reality and handles it honestly — suppressed values are flagged, never silently zero-filled — and the report surfaces a “suppressed records” counter so the audience understands why a national total doesn’t equal the sum of states.\n\nKey Findings\n\nGLP-1 medications are the standout growth story in Medicare Part D: class spend roughly tripled from ~$7B (2020) to $22B+ (2023) — about $54B cumulative over 2020–2023, with the latest year up ~70% YoY.\nThe growth is driven by both volume and cost — more beneficiaries and rising cost per beneficiary, not just price increases. Trulicity and Ozempic lead the class."
+  },
+  {
+    "objectID": "projects/cascadia-pharmacy.html#the-report",
+    "href": "projects/cascadia-pharmacy.html#the-report",
+    "title": "Cascadia Pharmacy",
+    "section": "The Report",
+    "text": "The Report\n\n\n\nGLP-1 Growth page — Power BI. KPI cards for cumulative spend, YoY growth, beneficiaries, and cost per beneficiary; spend trend 2020–2023; brand-level breakdown; and a suppressed-data disclosure so totals stay honest.\n\n\nA recorded walkthrough is a planned enhancement."
+  },
+  {
+    "objectID": "projects/cascadia-pharmacy.html#opportunities-for-future-enhancements",
+    "href": "projects/cascadia-pharmacy.html#opportunities-for-future-enhancements",
+    "title": "Cascadia Pharmacy",
+    "section": "Opportunities for Future Enhancements",
+    "text": "Opportunities for Future Enhancements\n\nAn Immunization Coverage & Access page (CDC VaxView) covering flu, RSV, and COVID adult coverage by state.\nA recorded walkthrough of the GLP-1 growth story."
+  },
+  {
+    "objectID": "projects/cascadia-pharmacy.html#tech-stack",
+    "href": "projects/cascadia-pharmacy.html#tech-stack",
+    "title": "Cascadia Pharmacy",
+    "section": "Tech Stack",
+    "text": "Tech Stack\n\nSQL Server 2025 T-SQL Python CMS Part D Data CDC VaxView Power BI DAX PowerShell"
+  },
+  {
+    "objectID": "projects/cascadia-pharmacy.html#links",
+    "href": "projects/cascadia-pharmacy.html#links",
+    "title": "Cascadia Pharmacy",
+    "section": "Links",
+    "text": "Links\n\nAbout Cascadia"
+  },
+  {
+    "objectID": "projects/job-offer-process-map.html",
+    "href": "projects/job-offer-process-map.html",
+    "title": "Job Offer Process Map",
+    "section": "",
+    "text": "Process design · A working system\n\n\n\n\nTwo phases, five lanes. Application runs every day and has one gate, owned by the candidate. Interview is triggered by an invite and repeats once per round, and every gate has two keys: the hiring side’s and the candidate’s."
+  },
+  {
+    "objectID": "projects/job-offer-process-map.html#frame",
+    "href": "projects/job-offer-process-map.html#frame",
+    "title": "Job Offer Process Map",
+    "section": "Frame",
+    "text": "Frame\n\n  Stage-GateStructure. Stages hold the work, gates hold the decisions. Outcomes: go, hold, kill, recycle.\n  BPMN swimlanesNotation. Lanes show who does each step; crossing a lane is a handoff.\n  PDCAThe round loop. Prep is Plan, interview is Do, retrospective is Check, next prep is Act.\n\n\n  event\n  gate\n  activity\n  conditional or loop"
+  },
+  {
+    "objectID": "projects/job-offer-process-map.html#application",
+    "href": "projects/job-offer-process-map.html#application",
+    "title": "Job Offer Process Map",
+    "section": "Phase 1: Application",
+    "text": "Phase 1: Application\nDaily cadence. One gate, owned by the candidate. Ends at the handoff to Interview.\n\n\n\n\n\n\n\n\nScheduled tasks\nClaude\nCandidate\nRecruiter\nHiring side\nG0 readinessentry criteria\nDaily runtimer start\nCollectboards, sites\nScore, reportdigest emailed\nG1 dispositiongo, hold, kill\nTailorresume, letter,answers\nKillreason logged\nSubmitemployer board\nApplicationsubmittedto Interview\n\n\n\n\n\ngo\n\n\nhold: resurfaces\n\n\n\n\nOn a phone, swipe the diagram sideways. The same steps are listed below.\n\n  GateG0 readiness (Candidate). Entry criteria: master resume, STAR library, rule layer.\n  EventDaily run (scheduled). Timer start.\n  Collect (scheduled). Job boards and employer career sites.\n  Score and report (scheduled). Ranked digest emailed.\n  GateG1 disposition (Candidate). Go = Create. Hold = Pass, back to the resurfacing board. Kill = Decline, with a reason: title too high, pay too low, or pay doesn't fit the level.\n  Tailor (Claude). Resume, cover letter, free-text answers.\n  Submit (Candidate). On the employer's own board, never an aggregator.\n  EventApplication submitted. Handoff to Interview."
+  },
+  {
+    "objectID": "projects/job-offer-process-map.html#interview",
+    "href": "projects/job-offer-process-map.html#interview",
+    "title": "Job Offer Process Map",
+    "section": "Phase 2: Interview",
+    "text": "Phase 2: Interview\nEvent-driven. The dashed frame is one round and repeats. Each round ends at a dual-key gate.\n\n\n\n\n\n\n\n\nScheduled tasks\nClaude\nCandidate\nRecruiter\nHiring side\n\neach round\nInvitemessage event\nEmail monitordetects invite\nScheduleaccept, book\nPrep docsplan: prep doc,call doc\nInterviewdo: recorded, transcribed;with recruiter or hiring side\nRetrospectivecheck\nBuild checkevery round\nBuildplan, then ship\nContinue?candidate's key\nAdvance?their key\nWithdrawend event\nOfferto negotiation\nNext roundact: re-prep\nRejectend event\nFollow-upwarm email,ship any buildin progress\nRecyclenew invite\n\n\n\n\n\n\n\nyes\n\nno\n\nships\n\nwait\n\nadvance\n\nwithdraw\n\n\n\n\nreject\n\nnext round\n\n\n\nre-entry\n\n\n\n  EventInvite (recruiter). Message event, picked up by the email monitor.\n  Schedule (Candidate). Accept, share availability.\n  Prep docs (Claude). Plan: prep doc to read before, call doc open during.\n  Interview (Candidate with the recruiter on the screener, the hiring side after that). Do: recorded with consent, transcribed. Portfolio walk in hiring manager and panel rounds, never the screener. Confirm the timeline before hanging up.\n  Retrospective (Claude). Check: what landed, what to cut, what they were hanging on.\n  GateBuild check (Candidate). Asked every round. On a yes, Claude builds it and it ships to the hiring side, where it can inform their decision. On a no, the round goes straight to the gate.\n  GateDual-key gate. Hiring side: advance or reject, after a wait. Candidate: continue or withdraw, based on their burning questions.\n  EventWithdraw. The candidate turns the key: the process ends on the candidate's side.\n  Next round. Act: back to prep with what the retrospective found.\n  EventOffer. Exits to negotiation and the accept/decline decision, both out of scope.\n  EventReject, then Follow-up: warm email, ship any build in progress.\n  EventRecycle. A new invite re-enters Phase 2 directly and skips Application.\n\nNot drawn: the timer event when a promised timeline passes, which gives a legitimate reason to make contact again."
+  },
+  {
+    "objectID": "projects/job-offer-process-map.html#build-rule",
+    "href": "projects/job-offer-process-map.html#build-rule",
+    "title": "Job Offer Process Map",
+    "section": "Build decision rule",
+    "text": "Build decision rule\n\n\n  Must-meetAn application exists. Someone on their side has named a problem in their own words. A plan-shaped answer can ship before the next gate.\n  Should-meetThe problem was confirmed when the candidate asked about it. It touches something on the resume, such as governance. It's a later round.\n  BackstopAt least one build per process. If none has fired by the last known round, force one.\n  Ship ruleConfirmed: ship later, in their language. Not confirmed: ship it anyway, framed as \"this might not be it.\""
+  },
+  {
+    "objectID": "projects/job-offer-process-map.html#vocabulary",
+    "href": "projects/job-offer-process-map.html#vocabulary",
+    "title": "Job Offer Process Map",
+    "section": "Vocabulary",
+    "text": "Vocabulary\n\n\n\n\n\nWorking term\nStandard term\nFrame\n\n\n\n\nStage 1 / Stage 2\nPhase\nStage-Gate\n\n\nInterview round\nStage\nStage-Gate\n\n\nPass/fail after a round\nGate, gatekeeper\nStage-Gate\n\n\nCreate / Pass / Decline\nGo / Hold / Kill\nStage-Gate\n\n\n\"Is this the build?\"\nGate criteria\nStage-Gate\n\n\nFalse terminal, reopened role\nRecycle, re-entry point\nStage-Gate\n\n\nInvite, rejection\nMessage event\nBPMN\n\n\nMissed timeline\nTimer event\nBPMN\n\n\nLies dormant\nWait state\nBPMN\n\n\nBuild fires at some gate\nConditional activity\nBPMN\n\n\nOffer / decline\nEnd event\nBPMN\n\n\nPrep doc, call doc, build\nDeliverable\nPM\n\n\nTranscript\nArtifact\nPM\n\n\nDaily run vs. invite-driven\nCadence vs. event-driven\nOps\n\n\nLock\nBaseline\nPM\n\n\nFlag\nParking lot, backlog\nPM / Agile\n\n\nDiscussed, not locked\nOpen issue\nPM"
+  },
+  {
+    "objectID": "projects/job-offer-process-map.html#terms",
+    "href": "projects/job-offer-process-map.html#terms",
+    "title": "Job Offer Process Map",
+    "section": "Terms",
+    "text": "Terms\n\n\n  JDJob description: the employer's posting for the role.\n  ATSApplicant tracking system: the employer's hiring software, which parses submitted resumes. Different systems parse the same resume differently.\n  Master resumeA long superset of every past role and result. Each tailored resume is cut down from it; nothing is written fresh.\n  STAR libraryA collection of past-work stories in Situation, Task, Action, Result form, reused across resumes, cover letters, application answers and interviews.\n  Rule layerThe written rules for tailoring: what to claim, what not to claim, what never to do. Gaps are stated, never glossed.\n  Resurfacing boardWhere held postings wait to be reconsidered on a later day.\n  BuildA piece of work made for one employer's named problem, usually a plan for how to solve it rather than a chart.\n  Portfolio walkA short live screen-share of past builds during a hiring manager or panel interview. Never on the screener."
+  },
+  {
+    "objectID": "projects/job-offer-process-map.html#open-questions",
+    "href": "projects/job-offer-process-map.html#open-questions",
+    "title": "Job Offer Process Map",
+    "section": "Open questions",
+    "text": "Open questions\n\n  Take-home / work-sample gate\n  Negotiation workstream\n  G1 go criteria (kill criteria are written; go criteria are not)\n  Resume length as a dial\n  ATS-aware formatting\n\n\n\n  Provenance\n  Process model v0, locked 2026-09-23. The source of truth is a Mermaid file, checked node by node and edge by edge against a written spec; this page is its rendered view. The build decision rule is inferred from past builds and accepted as a draft."
+  },
+  {
+    "objectID": "projects/cascadia-clothing.html",
+    "href": "projects/cascadia-clothing.html",
+    "title": "Cascadia Clothing",
+    "section": "",
+    "text": "Retail Analytics\n\n\nCascadia Clothing\n\nThe next Cascadia build — retail and ecommerce analytics, with the stack matched to the problem once the data is chosen.\n\n\n\n\nThe next Cascadia build: retail and ecommerce analytics for an apparel scenario — demand and inventory, merchandising performance, and fulfillment/OTIF. Drawing on my ecommerce BI background, it will extend the Cascadia approach into retail, with the tooling chosen to fit the data and scale. Check back, or follow along on GitHub."
   },
   {
     "objectID": "projects/cascadia-finance.html",
@@ -161,284 +357,39 @@
     "text": "Links\n\nView Live Module — the hosted Phase 1 executive pack\nMargin Walk & Segments — the Phase 2 gross-margin walk and Probe Cards vs Systems view\nPeer Benchmark & Governance — the Phase 3 US-listed T&M peer comparison + XBRL tag-mapping table\nQ2 FY2026 Filed vs Announced — the filed 10-Q reconciled line-by-line against my July 29 announced estimates; every GAAP line ties to the dollar\nQ2 FY2026 Read-Through — the pre-filing announced-tier margin walk (8-K press release, before the 10-Q)\nBuild Repository — Python ingest/conform/build, frozen SEC snapshots, SQLite star schema, validation report\nAbout Cascadia"
   },
   {
-    "objectID": "projects/cascadia-bi-migration.html",
-    "href": "projects/cascadia-bi-migration.html",
-    "title": "Cascadia BI Migration",
+    "objectID": "projects/sibling-conflict.html",
+    "href": "projects/sibling-conflict.html",
+    "title": "The Combinatorics of Sibling Conflict",
     "section": "",
-    "text": "BI Leadership / Metric Governance\n\n\n\n\nHow I’d run a Tableau → AI-native BI migration: retire self-serve reporting for the general population, migrate the dashboards that actually matter, and stand up a certified metric layer so the numbers the business runs on have one owned definition. An illustrative program design — company-agnostic, no confidential information."
+    "text": "Mathematics · A pet project\n\n\n\n\nI have four kids, each two years apart, and I grew up with only one sibling. The number of ways they could get into a fight seemed never-ending, so I counted it. The answer for four is 25.\nRead the Paper (PDF) Repository\nPreprint — queried to The Mathematical Intelligencer on 2026-08-12, reply pending. Not published, not peer-reviewed. Revised since the query, so the PDF here is newer than the one the editors have; the as-queried version is kept in the repository."
   },
   {
-    "objectID": "projects/cascadia-bi-migration.html#the-scenario",
-    "href": "projects/cascadia-bi-migration.html#the-scenario",
-    "title": "Cascadia BI Migration",
-    "section": "The Scenario",
-    "text": "The Scenario\nA high-growth company runs ~500 dashboards on a legacy BI tool — but fewer than 100 are actually used, and only ~20–25 are heavily used. A license renewal is the forcing function: renew for the whole population at full cost, or migrate the reporting that matters onto a modern, AI-assisted BI platform (sitting on the existing cloud data warehouse) and renew lean for a handful of admins.\nThe trap in a migration like this is treating it as a copy job. Rebuilding 500 dashboards on uncertified metrics just moves the technical debt to a new tool. The program below does the opposite: certify the numbers first, migrate only what’s used, and make parity QA — proving the new number equals the trusted old number — the actual deliverable."
+    "objectID": "projects/sibling-conflict.html#the-question",
+    "href": "projects/sibling-conflict.html#the-question",
+    "title": "The Combinatorics of Sibling Conflict",
+    "section": "The question",
+    "text": "The question\nA conflict configuration is an unordered pair of disjoint, nonempty subsets of the n children — the two sides — with everyone else uninvolved. That third category is the interesting part: a child can be on side A, on side B, or out of it entirely."
   },
   {
-    "objectID": "projects/cascadia-bi-migration.html#guiding-principles",
-    "href": "projects/cascadia-bi-migration.html#guiding-principles",
-    "title": "Cascadia BI Migration",
-    "section": "Guiding Principles",
-    "text": "Guiding Principles\n\nCertified layer first, dashboards second. A migrated dashboard built on an undefined metric just relocates the problem. Define the number, then build on it.\nMigrate what’s used; retire the rest on a published date. Most of the ~500 dashboards should be retired, not moved.\nTwo tiers, always labeled. Certified metrics for decisions; exploratory clearly marked as not-yet-locked.\nParity QA is the deliverable. With AI-assisted, prompt-driven rebuilds, construction is cheap — the value is proving the new number matches the trusted old one, or is correctly different and documented why.\nNo big-bang. Wave-by-wave cutover, each with hypercare.\nPartner, don’t turf-war. BI owns definitions, the context layer, and QA; platform engineering owns the warehouse and pipelines; data science owns the AI-platform depth.\nGovernance, not gatekeeping. Enable self-service on a trusted base rather than becoming the bottleneck everyone routes around."
+    "objectID": "projects/sibling-conflict.html#the-result",
+    "href": "projects/sibling-conflict.html#the-result",
+    "title": "The Combinatorics of Sibling Conflict",
+    "section": "The result",
+    "text": "The result\nEach child goes to side A, side B, or neither, giving 3n assignments. Drop the ones where a side is empty (2·2n − 1, by inclusion–exclusion), halve it because the labels A and B are interchangeable, and you get:\n\\[C(n) = \\frac{3^n - 2 \\cdot 2^n + 1}{2}\\]\nWhich is not an ad hoc expression — it’s S(n+1, 3), a Stirling number of the second kind, OEIS A000392.\nThe obvious thing to compare it against is Bossard’s 1945 count of family relationships, n(n−1)/2. I had those two side by side as rival quantities until a reader pointed out that they aren’t: a sibling pair is precisely a configuration in which both sides are single children. The pairs don’t run alongside C(n), they sit inside it. Everything else in C(n) is a split where at least one side is a bloc.\n\n\n\n\n\n\n\nAll six ways three children can take sides. The three one-against-one cases in the top row are exactly the three sibling pairs — the subset drawn rather than asserted.\n\n\n\nConflict configurations C(n) = S(n+1, 3), against the one-against-one configurations they contain, n(n−1)/2 — Bossard’s sibling pairs. All values exact.\n\n\n\n\n\n\n\nChildren n\nConflict configurations C(n)\nOne against one, n(n−1)/2\n\n\n\n\n1\n0\n0\n\n\n2\n1\n1\n\n\n3\n6\n3\n\n\n4\n25\n6\n\n\n5\n90\n10\n\n\n6\n301\n15\n\n\n7\n966\n21\n\n\n8\n3,025\n28\n\n\n\nOf the 25 ways four children can take sides, 6 are one against one. Of the 3,025 ways eight children can, 28 are. The containing space grows exponentially; the thin slice of it where nobody sides with anybody grows quadratically.\n\n\n\n\n\n\n\nThe range most families are actually in, n = 1 to 4, with every value readable.\n\n\n\n\n\n\n\n\n\nThe same two counts out to n = 8, where the shape of the growth takes over."
   },
   {
-    "objectID": "projects/cascadia-bi-migration.html#the-plan",
-    "href": "projects/cascadia-bi-migration.html#the-plan",
-    "title": "Cascadia BI Migration",
-    "section": "The Plan",
-    "text": "The Plan\n\n\n\n\nNorth Star: by the renewal deadline, legacy-BI reporting is retired for the general population (~150 → ~5 licenses); the ~20–25 heavily-used dashboards are migrated and certified on a trusted metric layer in the new platform.\n\n\n\nMO 1\n\n\nMO 2\n\n\nMO 3\n\n\nMO 4\n\n\nMO 5\n\n\nMO 6\n\n\n\n\n0 · Mobilize & AlignWk 1–2\n\n\n\nMobilize\n\n\n\n\n\n1 · Discover & InventoryWk 2–5\n\n\n\nDiscover & Inventory\n\n\n\n\n\n2 · Govern & CertifyWk 4–8\n\n\n\nGovern & Certify\n\n\n\n\n\n3 · PilotWk 7–10\n\n\n\nPilot\n\n\n\n\n\n4 · Wave MigrationWk 9–20\n\n\n\nWave Migration (by department / value)\n\n\n\n\n\n5 · Sunset & RenewalWk 18–24\n\n\n\nSunset & Renew (~5 licenses)\n\n\n\n\n\nGovernance & QAcontinuous\n\n\n\ncertified layer · parity QA (ongoing)\n\n\n\n\n\nHypercarerolling\n\n\n\n2–4 wks after each wave\n\n\n\n\n\n\n\n\n\nG0mandate + seam\n\n\n\n\n\n\n\nG1backlog + retire list\n\n\n\n\n\n\n\nG2catalog v1\n\n\n\n\n\n\n\nG3pilot adopted\n\n\n\n\n\n\n\nG4ready to sunset\n\n\n\n\n\n\n\nG5renewal\n\n\n\n\n Sequential phase (has an exit gate)  Pilot (proof of the motion)  Continuous track  Decision gate (go/no-go)\n\n\n\nFront-loaded discovery and governance; migration waves through the middle; sunset lands on the renewal deadline. Governance and QA run continuously once stood up, and bars overlap by design."
+    "objectID": "projects/sibling-conflict.html#what-it-doesnt-claim",
+    "href": "projects/sibling-conflict.html#what-it-doesnt-claim",
+    "title": "The Combinatorics of Sibling Conflict",
+    "section": "What it doesn’t claim",
+    "text": "What it doesn’t claim\nIt counts a possibility space — not how often siblings actually fight, how badly, or how any of it turns out. Plenty of big families are close and plenty of small ones aren’t.\nIt’s also not a novelty claim over the field. Bossard (1945) counted family relationships and Kephart (1950) extended that to subgroupings; the paper claims only to extend that line to opposing-sides configurations, and to say plainly that Bossard’s count sits inside the new one rather than beside it.\nThe counts were verified two ways — brute-force enumeration of all 3n assignments for n = 1–8, and the closed form against OEIS. The figures went through four rounds of blind reading panels; the third is what caught the subset error above. The records are in the repository."
   },
   {
-    "objectID": "projects/cascadia-bi-migration.html#phases-exit-gates",
-    "href": "projects/cascadia-bi-migration.html#phases-exit-gates",
-    "title": "Cascadia BI Migration",
-    "section": "Phases & Exit Gates",
-    "text": "Phases & Exit Gates\n\n\n\n\n\n\n\n\n\nPhase\nWeeks\nObjective\nExit gate\n\n\n\n\n0 · Mobilize & Align\n1–2\nConfirm scope, mandate, and the real state of the platform + warehouse\nCharter signed; BI / platform-eng / data-science seam agreed in writing\n\n\n1 · Discover & Inventory\n2–5\nKnow what exists, what’s used, and what the business actually runs on\nPrioritized backlog + retire list approved; top-15 metric shortlist\n\n\n2 · Govern & Certify\n4–8\nStand up the trusted metric layer the platform consumes\nCertified Metric Catalog v1; parity-QA process ratified\n\n\n3 · Pilot\n7–10\nProve the motion end-to-end with a friendly, high-value area\nPilot adopted; parity signed off; per-dashboard runbook validated\n\n\n4 · Wave Migration\n9–20\nMigrate the used dashboards in prioritized waves\nAll used dashboards migrated & certified; only long-tail remains\n\n\n5 · Sunset & Renewal\n18–24\nTurn legacy BI off for the general population; renew lean\nGeneral population off legacy BI; ~5-license renewal executed"
-  },
-  {
-    "objectID": "projects/cascadia-bi-migration.html#risk-register",
-    "href": "projects/cascadia-bi-migration.html#risk-register",
-    "title": "Cascadia BI Migration",
-    "section": "Risk Register",
-    "text": "Risk Register\n\n\n\n\n\n\n\n\nRisk\nImpact\nMitigation\n\n\n\n\nStakeholder outreach never gets prioritized\nHigh — discovery stalls the whole plan\nMake it the Phase-1 headline; short structured interviews; executive air cover to secure time\n\n\n“Same number, different answer” after rebuild\nHigh — kills trust in the new platform\nCertify the metric before rebuild; parity QA every dashboard; label board-vs-operating differences explicitly\n\n\nRefresh-lag surprises users expecting real-time\nMedium\nSet as-of expectations in the semantic layer; match cadence to the decision; escalate true real-time needs to engineering\n\n\nAI skeptics / “the tool is wrong”\nMedium\nMost “wrong” is an undefined metric — show the certified definition + parity, and win skeptics one number at a time\n\n\nTurf friction over the context layer\nMedium\nAgree the seam explicitly at G0; co-own the context layer — BI brings business definitions, data science brings platform depth\n\n\nHidden legacy tech debt (“nobody knows how it was built”)\nMedium\nTreat undocumented dashboards as retire-candidates unless a user defends them; don’t faithfully reproduce debt\n\n\nScope creep (migrate all 500 / gold-plate)\nMedium\nRetire-by-default; migrate only used; keep exploratory cheap and clearly labeled"
-  },
-  {
-    "objectID": "projects/cascadia-bi-migration.html#success-metrics",
-    "href": "projects/cascadia-bi-migration.html#success-metrics",
-    "title": "Cascadia BI Migration",
-    "section": "Success Metrics",
-    "text": "Success Metrics\n\nLicense reduction: ~150 → ~5 by renewal (the headline).\nDashboards: # migrated & certified vs. # retired vs. # remaining (target: 100% of used migrated).\nCertified metrics: count in the catalog, each with a definition, source, and owner.\nAdoption: active users on the new versions; legacy usage trending to zero for the general population.\nTrust: definitional disputes raised vs. resolved; parity pass-rate at cutover.\nCost: license spend avoided; warehouse-refresh savings from governance.\nCycle: time-to-migrate per dashboard, trending down as the runbook matures."
-  },
-  {
-    "objectID": "projects/cascadia-bi-migration.html#skills-demonstrated",
-    "href": "projects/cascadia-bi-migration.html#skills-demonstrated",
-    "title": "Cascadia BI Migration",
-    "section": "Skills Demonstrated",
-    "text": "Skills Demonstrated\nBI program leadership and delivery · metric governance and certification (one definition, source, and owner per number) · stakeholder management and change enablement across non-technical teams (sales, clinical ops, finance, RevOps) · parity QA for AI-generated queries · cross-functional partnership with platform engineering and data science · phased delivery with explicit go/no-go gates.\n\nAn illustrative program design demonstrating how I approach a BI platform migration and metric-governance program. Tools referenced are generic; no proprietary or confidential information is included."
-  },
-  {
-    "objectID": "projects/job-offer-process-map.html",
-    "href": "projects/job-offer-process-map.html",
-    "title": "Job Offer Process Map",
-    "section": "",
-    "text": "Process design · A working system\n\n\n\n\nTwo phases, five lanes. Application runs every day and has one gate, owned by the candidate. Interview is triggered by an invite and repeats once per round, and every gate has two keys: the hiring side’s and the candidate’s."
-  },
-  {
-    "objectID": "projects/job-offer-process-map.html#frame",
-    "href": "projects/job-offer-process-map.html#frame",
-    "title": "Job Offer Process Map",
-    "section": "Frame",
-    "text": "Frame\n\n  Stage-GateStructure. Stages hold the work, gates hold the decisions. Outcomes: go, hold, kill, recycle.\n  BPMN swimlanesNotation. Lanes show who does each step; crossing a lane is a handoff.\n  PDCAThe round loop. Prep is Plan, interview is Do, retrospective is Check, next prep is Act.\n\n\n  event\n  gate\n  activity\n  conditional or loop"
-  },
-  {
-    "objectID": "projects/job-offer-process-map.html#application",
-    "href": "projects/job-offer-process-map.html#application",
-    "title": "Job Offer Process Map",
-    "section": "Phase 1: Application",
-    "text": "Phase 1: Application\nDaily cadence. One gate, owned by the candidate. Ends at the handoff to Interview.\n\n\n\n\n\n\n\n\nScheduled tasks\nClaude\nCandidate\nRecruiter\nHiring side\nG0 readinessentry criteria\nDaily runtimer start\nCollectboards, sites\nScore, reportdigest emailed\nG1 dispositiongo, hold, kill\nTailorresume, letter,answers\nKillreason logged\nSubmitemployer board\nApplicationsubmittedto Interview\n\n\n\n\n\ngo\n\n\nhold: resurfaces\n\n\n\n\nOn a phone, swipe the diagram sideways. The same steps are listed below.\n\n  GateG0 readiness (Candidate). Entry criteria: master resume, STAR library, rule layer.\n  EventDaily run (scheduled). Timer start.\n  Collect (scheduled). Job boards and employer career sites.\n  Score and report (scheduled). Ranked digest emailed.\n  GateG1 disposition (Candidate). Go = Create. Hold = Pass, back to the resurfacing board. Kill = Decline, with a reason: title too high, pay too low, or pay doesn't fit the level.\n  Tailor (Claude). Resume, cover letter, free-text answers.\n  Submit (Candidate). On the employer's own board, never an aggregator.\n  EventApplication submitted. Handoff to Interview."
-  },
-  {
-    "objectID": "projects/job-offer-process-map.html#interview",
-    "href": "projects/job-offer-process-map.html#interview",
-    "title": "Job Offer Process Map",
-    "section": "Phase 2: Interview",
-    "text": "Phase 2: Interview\nEvent-driven. The dashed frame is one round and repeats. Each round ends at a dual-key gate.\n\n\n\n\n\n\n\n\nScheduled tasks\nClaude\nCandidate\nRecruiter\nHiring side\n\neach round\nInvitemessage event\nEmail monitordetects invite\nScheduleaccept, book\nPrep docsplan: prep doc,call doc\nInterviewdo: recorded, transcribed;with recruiter or hiring side\nRetrospectivecheck\nBuild checkevery round\nBuildplan, then ship\nContinue?candidate's key\nAdvance?their key\nWithdrawend event\nOfferto negotiation\nNext roundact: re-prep\nRejectend event\nFollow-upwarm email,ship any buildin progress\nRecyclenew invite\n\n\n\n\n\n\n\nyes\n\nno\n\nships\n\nwait\n\nadvance\n\nwithdraw\n\n\n\n\nreject\n\nnext round\n\n\n\nre-entry\n\n\n\n  EventInvite (recruiter). Message event, picked up by the email monitor.\n  Schedule (Candidate). Accept, share availability.\n  Prep docs (Claude). Plan: prep doc to read before, call doc open during.\n  Interview (Candidate with the recruiter on the screener, the hiring side after that). Do: recorded with consent, transcribed. Portfolio walk in hiring manager and panel rounds, never the screener. Confirm the timeline before hanging up.\n  Retrospective (Claude). Check: what landed, what to cut, what they were hanging on.\n  GateBuild check (Candidate). Asked every round. On a yes, Claude builds it and it ships to the hiring side, where it can inform their decision. On a no, the round goes straight to the gate.\n  GateDual-key gate. Hiring side: advance or reject, after a wait. Candidate: continue or withdraw, based on their burning questions.\n  EventWithdraw. The candidate turns the key: the process ends on the candidate's side.\n  Next round. Act: back to prep with what the retrospective found.\n  EventOffer. Exits to negotiation and the accept/decline decision, both out of scope.\n  EventReject, then Follow-up: warm email, ship any build in progress.\n  EventRecycle. A new invite re-enters Phase 2 directly and skips Application.\n\nNot drawn: the timer event when a promised timeline passes, which gives a legitimate reason to make contact again."
-  },
-  {
-    "objectID": "projects/job-offer-process-map.html#build-rule",
-    "href": "projects/job-offer-process-map.html#build-rule",
-    "title": "Job Offer Process Map",
-    "section": "Build decision rule",
-    "text": "Build decision rule\n\n\n  Must-meetAn application exists. Someone on their side has named a problem in their own words. A plan-shaped answer can ship before the next gate.\n  Should-meetThe problem was confirmed when the candidate asked about it. It touches something on the resume, such as governance. It's a later round.\n  BackstopAt least one build per process. If none has fired by the last known round, force one.\n  Ship ruleConfirmed: ship later, in their language. Not confirmed: ship it anyway, framed as \"this might not be it.\""
-  },
-  {
-    "objectID": "projects/job-offer-process-map.html#vocabulary",
-    "href": "projects/job-offer-process-map.html#vocabulary",
-    "title": "Job Offer Process Map",
-    "section": "Vocabulary",
-    "text": "Vocabulary\n\n\n\n\n\nWorking term\nStandard term\nFrame\n\n\n\n\nStage 1 / Stage 2\nPhase\nStage-Gate\n\n\nInterview round\nStage\nStage-Gate\n\n\nPass/fail after a round\nGate, gatekeeper\nStage-Gate\n\n\nCreate / Pass / Decline\nGo / Hold / Kill\nStage-Gate\n\n\n\"Is this the build?\"\nGate criteria\nStage-Gate\n\n\nFalse terminal, reopened role\nRecycle, re-entry point\nStage-Gate\n\n\nInvite, rejection\nMessage event\nBPMN\n\n\nMissed timeline\nTimer event\nBPMN\n\n\nLies dormant\nWait state\nBPMN\n\n\nBuild fires at some gate\nConditional activity\nBPMN\n\n\nOffer / decline\nEnd event\nBPMN\n\n\nPrep doc, call doc, build\nDeliverable\nPM\n\n\nTranscript\nArtifact\nPM\n\n\nDaily run vs. invite-driven\nCadence vs. event-driven\nOps\n\n\nLock\nBaseline\nPM\n\n\nFlag\nParking lot, backlog\nPM / Agile\n\n\nDiscussed, not locked\nOpen issue\nPM"
-  },
-  {
-    "objectID": "projects/job-offer-process-map.html#terms",
-    "href": "projects/job-offer-process-map.html#terms",
-    "title": "Job Offer Process Map",
-    "section": "Terms",
-    "text": "Terms\n\n\n  JDJob description: the employer's posting for the role.\n  ATSApplicant tracking system: the employer's hiring software, which parses submitted resumes. Different systems parse the same resume differently.\n  Master resumeA long superset of every past role and result. Each tailored resume is cut down from it; nothing is written fresh.\n  STAR libraryA collection of past-work stories in Situation, Task, Action, Result form, reused across resumes, cover letters, application answers and interviews.\n  Rule layerThe written rules for tailoring: what to claim, what not to claim, what never to do. Gaps are stated, never glossed.\n  Resurfacing boardWhere held postings wait to be reconsidered on a later day.\n  BuildA piece of work made for one employer's named problem, usually a plan for how to solve it rather than a chart.\n  Portfolio walkA short live screen-share of past builds during a hiring manager or panel interview. Never on the screener."
-  },
-  {
-    "objectID": "projects/job-offer-process-map.html#open-questions",
-    "href": "projects/job-offer-process-map.html#open-questions",
-    "title": "Job Offer Process Map",
-    "section": "Open questions",
-    "text": "Open questions\n\n  Take-home / work-sample gate\n  Negotiation workstream\n  G1 go criteria (kill criteria are written; go criteria are not)\n  Resume length as a dial\n  ATS-aware formatting\n\n\n\n  Provenance\n  Process model v0, locked 2026-09-23. The source of truth is a Mermaid file, checked node by node and edge by edge against a written spec; this page is its rendered view. The build decision rule is inferred from past builds and accepted as a draft."
-  },
-  {
-    "objectID": "projects/cascadia-fee-examiner.html",
-    "href": "projects/cascadia-fee-examiner.html",
-    "title": "Cascadia Fee Examiner",
-    "section": "",
-    "text": "Legal Operations Analytics\n\n\n\n\nA frozen bankruptcy research database, a public court docket, and two professional task-code vocabularies — three sources, three owners, none sharing an identifier. A stated, published rule resolves 9 of 25 caption-to-database firm pairs; the other 16 are reported with the reason they didn’t match, not dropped. The acquisition itself is reported at its actual state, not its finished one: 48 of 216 eligible cases searched so far.\nThree systems, one firm, no shared key"
-  },
-  {
-    "objectID": "projects/cascadia-fee-examiner.html#overview",
-    "href": "projects/cascadia-fee-examiner.html#overview",
-    "title": "Cascadia Fee Examiner",
-    "section": "Overview",
-    "text": "Overview\nA fee examiner is the officer a bankruptcy court appoints to review what the professionals actually billed the estate — a cost record the examiner did not produce, checked against vocabularies the examiner did not write. This module takes that posture and builds the spine underneath it: a frozen copy of the Florida-UCLA-LoPucki Bankruptcy Research Database, fee applications and fee orders pulled from the public docket through CourtListener’s RECAP archive, and two professional task-code vocabularies — the ABA’s 1997 UTBMS code set and the U.S. Trustee’s Appendix B categories. Three sources, three owners, and none of them shares an identifier with another.\nEvery other module in this portfolio proves a spine can be built from one source, or from sources that already share a key. This is the first to resolve identity where no key exists at all — the same firm named one way in an academic database’s editorial record and another way in a court filing’s caption, with nothing but the text itself to join them on. The answer here is not a similarity score. It is a stated, auditable rule, written down before a single row was resolved, plus a policy of publishing what the rule cannot resolve rather than dropping it or guessing at it.\nThe population is 216 large, public-company Chapter 11 cases filed under the U.S. Trustee’s Appendix B fee guidelines. 48 have been searched against the docket archive so far; the rest are not “uncovered” — they are not yet searched, and the module keeps those two claims apart rather than letting one stand in for the other."
-  },
-  {
-    "objectID": "projects/cascadia-fee-examiner.html#why-this-stack",
-    "href": "projects/cascadia-fee-examiner.html#why-this-stack",
-    "title": "Cascadia Fee Examiner",
-    "section": "Why This Stack",
-    "text": "Why This Stack\nPython’s standard library, plus two dependencies. csv, json, hashlib, re, pathlib and a handful of others do the conforming. The only third-party packages anywhere in the build are requests, to pull from the RECAP API under its own rate limit, and Playwright, to render the published charts through headless Chromium — the same renderer that produced the images the blind reading panel saw.\nThere is deliberately no database. The frozen spine is 1,218 cases; the acquisition has retrieved 63 documents so far. At that scale a warehouse is scaffolding around a problem that was never about row count — every artifact is a flat CSV or JSON file, hash-verified where it is frozen and rebuilt from scratch where it is live. The hard part was never fitting the data anywhere; it was that three sources describing the same events do not agree on what to call them."
-  },
-  {
-    "objectID": "projects/cascadia-fee-examiner.html#architecture",
-    "href": "projects/cascadia-fee-examiner.html#architecture",
-    "title": "Cascadia Fee Examiner",
-    "section": "Architecture",
-    "text": "Architecture\nLoPucki Bankruptcy Research Database (frozen, hash-verified) → subject-matter exclusion → Appendix B-era filter → resumable RECAP acquisition → UTBMS/USTP crosswalk + entity resolution → fee-award reconciliation attempt → static ECharts, rendered by Playwright.\n\nFreeze. The BRD Cases table is pulled once and verified by SHA-256 against the frozen copy on every build. The as-of date, 2023-01-12, is the publisher’s own release date, not a retrieval date. 1,218 cases sit in the snapshot; 95 are excluded at an industry-code test before any measure runs, because no telecommunications debtor is analysed in this module; 216 fall inside the Appendix B era that makes fee data reachable at all.\nAcquire. A resumable pull against CourtListener’s RECAP archive, bounded by a 50-requests-per-hour limit on either credential tier. 48 of 216 cases have been searched; 168 have not — reported as not yet searched, a different claim from not covered, never conflated with it. 6 searched cases were truncated at a page cap and are excluded from the reach rates rather than counted as complete.\nConform. Two independent resolution problems, run separately. The first crosswalks the ABA’s 1997 UTBMS task-code set against the U.S. Trustee’s Appendix B categories — 9 of 22 categories match exactly, 8 are renamed only, 2 are broader in Appendix B, and 3 have no UTBMS counterpart at all. The Trustee’s own adoption notice claims all but one of seven older categories carried forward; this build tested that claim instead of repeating it, and named the one: Reporting. The second resolves firm identity between the database’s editorial name and the docket caption’s filer string, by the rule below.\nReconcile. Fee applications are checked against fee orders on the same docket. None have paired cleanly yet — every unpaired row states which of three reasons stopped it, down to confirming that a missing order is a coverage gap in the public archive, not a parsing failure.\nPublish. Three independent gates must pass before anything renders; render_charts.py then drives headless Chromium to produce the static charts."
-  },
-  {
-    "objectID": "projects/cascadia-fee-examiner.html#headline-skill-resolving-firm-identity-and-publishing-what-it-cant",
-    "href": "projects/cascadia-fee-examiner.html#headline-skill-resolving-firm-identity-and-publishing-what-it-cant",
-    "title": "Cascadia Fee Examiner",
-    "section": "Headline Skill: Resolving Firm Identity, and Publishing What It Can’t",
-    "text": "Headline Skill: Resolving Firm Identity, and Publishing What It Can’t\nThe differentiator is not that two names got matched. It is that the rule was written down before a single row was resolved, and that a near-100% match rate is treated as a warning sign rather than a win.\nThe rule. A candidate pair matches when the database’s short, editorial firm name is a token subset of the docket caption’s longer, formal name — never a similarity score, and never a single shared token unless that token is the database name’s only token and it is unique across every candidate caption on that docket. Both sides are normalized first: lowercased, accents stripped, “&” expanded to “and,” entity suffixes dropped (LLP, LLC, PC, Ltd…), role words dropped (attorneys, counsel, debtors, committee…).\nThe result, and what happens to the rest. 9 of 25 caption-to-database pairs resolve. The other 16 are written to a named file with a stated reason, not discarded — most often that the database recorded only the lead firm on a case where the docket caption names a co-counsel, local, or conflicts firm the database never captured. They are one shared mechanism so far, not sixteen distinct diagnoses; telling them apart by actual cause is recorded as the resolver’s own next build. A hand-authored override file exists for pairs the rule itself cannot reach — built, and unused: 0 overrides in the current run.\nPublishing the miss is the point. The module’s own governance record states the anti-goal directly: a match rate near 100% would be evidence the rule is too loose, not that the data is clean."
-  },
-  {
-    "objectID": "projects/cascadia-fee-examiner.html#validation",
-    "href": "projects/cascadia-fee-examiner.html#validation",
-    "title": "Cascadia Fee Examiner",
-    "section": "Validation",
-    "text": "Validation\nThree independent gates, run separately from the scripts they check, and all three currently pass. One re-asserts the snapshot’s hash, confirms every file the freeze depends on is actually tracked by git rather than silently ignored, checks the output schema for an added as well as a forbidden column, and re-runs the subject-matter exclusion against the real output instead of trusting the run that produced it. A second is the same freeze-integrity script every Cascadia module carries, byte-identical by design. A third re-derives every published cell down a path implemented separately from the build — indexed and aggregated in a different order, so one bug cannot reproduce itself in both places.\nThe reconciliation check found something more interesting than a clean pass. Crossfooting a document’s two exhibits — its timekeeper table against its category summary — should confirm they describe the same hours. Run against the documents where both exhibits parsed, it found zero comparable, zero tied, and every one not comparable, for a stated reason: a final application’s category summary runs cumulative across the whole case, while its timekeeper table covers one billing period, and forcing those two into agreement would have been the wrong answer, not a passing check.\nThen a blind reading panel read the rendered charts. Four seats, seeing only the five published chart images — no build notes, no source data, no brief, and no access to each other. They filed 15 findings. Every one was dispositioned on its own evidence: 9 fixed in the chart source; 2 that the panel had accepted with a stated reason were overridden into a real revision after the underlying data was checked directly; 1 resolved by a reclassification check neither the panel nor the original build could run; 3 rejected as filed.\nAaron then read the shipped rendering directly, in two further rounds the panel had no part in. The first caught what a fixed disposition list cannot: one chart’s court codes were unreadable to a reader who does not already have bankruptcy court abbreviations memorized, and three separate charts had each scaled their axis to a full category or pair count rather than to the tallest bar, leaving most of the plotted area empty. Both were fixed. The second round simplified further, dropping the unreadable court code from its chart entirely rather than only relabeling it."
-  },
-  {
-    "objectID": "projects/cascadia-fee-examiner.html#the-module",
-    "href": "projects/cascadia-fee-examiner.html#the-module",
-    "title": "Cascadia Fee Examiner",
-    "section": "The Module",
-    "text": "The Module\nFive charts, read against a health surface generated by the same gates that must pass before anything publishes — nothing on the page is restated by hand.\n\nCoverage by court — a ranked bar chart, one bar per court searched so far, reach from 0% to 100%. It carries one claim only: of the cases searched, how many returned at least one retrievable document. It says nothing about the cases not yet searched, and does not let a reader confuse the two.\nVocabulary crosswalk — UTBMS against Appendix B, across four categories: exact, renamed, broader, and no counterpart at all.\nFirm-identity resolution — the 9 resolved pairs against the 16 that are not, all sharing one stated mechanism rather than sixteen separate diagnoses.\nStaffing split — a single fee application’s own hours and fees, by role. A reading-panel question changed this chart: it reads as one document’s internal split, not a sampled pattern, because the other two in-scope filings contribute only a pooled paraprofessional line.\nAward reconciliation — zero of eleven applications paired against what the court actually allowed, broken out by which of three reasons stopped each one. A follow-up check, prompted by the same panel question, confirmed the largest reason is a coverage gap in the public archive rather than a parser miss: the classifier found dozens of order-shaped docket entries correctly identified across the underlying dockets, every one marked unavailable — nobody has purchased and uploaded the document.\n\nWhat it refuses to publish, and why. Total fees per case — the archive holds a minority of applications for most cases, so a total would sum an unknown fraction and read as complete. Anything at per-timekeeper grain — no per-person row exists anywhere in the pipeline; aggregation happens before anything is written. Anything cut by debtor identity — no output carries a party column. Awarded amounts as an input to any other measure — they are the reconciliation’s answer key, and an answer key used as an input stops being a check."
-  },
-  {
-    "objectID": "projects/cascadia-fee-examiner.html#roadmap",
-    "href": "projects/cascadia-fee-examiner.html#roadmap",
-    "title": "Cascadia Fee Examiner",
-    "section": "Roadmap",
-    "text": "Roadmap\n\nContinue the acquisition: 168 of 216 cases remain unsearched, bound by a 50-requests-per-hour limit. A quarterly coverage re-check is designed but not yet scheduled to run on its own.\nClassify the 16 unresolved firm pairs by actual cause — an abbreviation mismatch reads very differently from a firm the database never recorded at all — rather than the single shared mechanism they currently publish under.\nExtend entity resolution to debtor entities filed under one lead case, which this build does not attempt."
-  },
-  {
-    "objectID": "projects/cascadia-fee-examiner.html#tech-stack",
-    "href": "projects/cascadia-fee-examiner.html#tech-stack",
-    "title": "Cascadia Fee Examiner",
-    "section": "Tech Stack",
-    "text": "Tech Stack\n\nPython requests Playwright Apache ECharts Flat CSV / JSON Static HTML / JS GitHub Pages Git"
-  },
-  {
-    "objectID": "projects/cascadia-fee-examiner.html#disclosure",
-    "href": "projects/cascadia-fee-examiner.html#disclosure",
-    "title": "Cascadia Fee Examiner",
-    "section": "Disclosure",
-    "text": "Disclosure\nBuilt from three public sources: the Florida-UCLA-LoPucki Bankruptcy Research Database, used under its published attribution terms; fee applications and fee orders retrieved from the federal courts’ public dockets via CourtListener’s RECAP archive; and two public task-code vocabularies — the U.S. Trustee’s Appendix B categories and the American Bar Association’s UTBMS code set, reproduced by the LEDES Oversight Committee with the ABA’s permission.\nNo natural person’s name appears anywhere on the page or in the module’s data — not a timekeeper, not an attorney of record, not a judge — and no telecommunications debtor is analysed; that exclusion runs at the spine, before any measure, on an industry-code test rather than a name match. Nothing here is legal advice.\nIndependent portfolio project."
-  },
-  {
-    "objectID": "projects/cascadia-fee-examiner.html#links",
-    "href": "projects/cascadia-fee-examiner.html#links",
-    "title": "Cascadia Fee Examiner",
+    "objectID": "projects/sibling-conflict.html#links",
+    "href": "projects/sibling-conflict.html#links",
+    "title": "The Combinatorics of Sibling Conflict",
     "section": "Links",
-    "text": "Links\n\nThree systems, one firm, no shared key — the live module: five charts, the health surface, and what it refuses to publish\nBuild Repository — the source register, the entity-resolution rule, the reading-panel disposition, and the three validation gates\nAbout Cascadia"
-  },
-  {
-    "objectID": "projects/cascadia-medical-devices.html",
-    "href": "projects/cascadia-medical-devices.html",
-    "title": "Cascadia Medical Devices",
-    "section": "",
-    "text": "Manufacturing Analytics\n\n\n\n\nProving that a production-grade BI architecture scales from raw sensor data to boardroom OEE dashboards — in a single, reproducible build."
-  },
-  {
-    "objectID": "projects/cascadia-medical-devices.html#overview",
-    "href": "projects/cascadia-medical-devices.html#overview",
-    "title": "Cascadia Medical Devices",
-    "section": "Overview",
-    "text": "Overview\nA full analytics stack for a fictional 3-line medical-device manufacturer, built on ~5.9M synthetic production events across 29 months, paired with real NASA C-MAPSS turbofan run-to-failure sensor data for predictive maintenance. It demonstrates dimensional modeling at scale, a medallion pipeline, and root-cause operational analytics."
-  },
-  {
-    "objectID": "projects/cascadia-medical-devices.html#business-problem",
-    "href": "projects/cascadia-medical-devices.html#business-problem",
-    "title": "Cascadia Medical Devices",
-    "section": "Business Problem",
-    "text": "Business Problem\nManufacturing leaders couldn’t see why on-time delivery was slipping on certain product lines. The data existed but was fragmented across systems with no single, trusted view."
-  },
-  {
-    "objectID": "projects/cascadia-medical-devices.html#architecture",
-    "href": "projects/cascadia-medical-devices.html#architecture",
-    "title": "Cascadia Medical Devices",
-    "section": "Architecture",
-    "text": "Architecture\nThis build is the portfolio’s full enterprise-BI stack — the one Cascadia domain that runs end to end on Microsoft Fabric:\n\n\n\n\nCascadia end-to-end data platform\n\n\n\nSource (SQL Server): CascadiaMES — star schema with 4 fact tables, 8 dimensions, dim_date, ~5.9M rows, plus a separate schema for NASA C-MAPSS sensor data. Loaded reproducibly via PowerShell; DP-600-aligned.\nPipeline (Microsoft Fabric): Bronze → Silver → Gold medallion lakehouse, implemented in PySpark notebooks.\nSemantic model + report (Power BI): Direct Lake connection; DAX measures for OEE, MTBF, defect rate, and on-time-in-full delivery."
-  },
-  {
-    "objectID": "projects/cascadia-medical-devices.html#data-sources",
-    "href": "projects/cascadia-medical-devices.html#data-sources",
-    "title": "Cascadia Medical Devices",
-    "section": "Data Sources",
-    "text": "Data Sources\n\n\n\n\n\n\n\n\n\nSource\nType\nRows\nNotes\n\n\n\n\nCascadiaMES (simulated)\nSQL Server\n~5.9M\nSeed-controlled deterministic generator; 4 fact tables, 8 dimensions\n\n\nNASA C-MAPSS\nPublic (NASA)\n265K cycles\nTurbofan Engine Degradation dataset (FD001–FD004); cited and disclosed"
-  },
-  {
-    "objectID": "projects/cascadia-medical-devices.html#headline-skill-root-cause-analytics-predictive-maintenance",
-    "href": "projects/cascadia-medical-devices.html#headline-skill-root-cause-analytics-predictive-maintenance",
-    "title": "Cascadia Medical Devices",
-    "section": "Headline Skill: Root-Cause Analytics & Predictive Maintenance",
-    "text": "Headline Skill: Root-Cause Analytics & Predictive Maintenance\nThe dataset carries an engineered, discoverable story: a single station’s cycle time drifts up (≈58→69s), dragging First Pass Yield down on one line (≈95.5%→90.2%) and on-time-in-full delivery down on the affected product (≈92%→69%) — while control lines stay flat. The reporting isolates the root cause rather than just showing the symptom.\nThe NASA C-MAPSS layer adds a parallel story: remaining useful life (RUL) modeling on turbofan engine sensor data, surfaced as a reliability/maintenance planning view in the same report."
-  },
-  {
-    "objectID": "projects/cascadia-medical-devices.html#the-report",
-    "href": "projects/cascadia-medical-devices.html#the-report",
-    "title": "Cascadia Medical Devices",
-    "section": "The Report",
-    "text": "The Report\n\n\n\nThe manufacturing analytics report — Power BI. OEE, FPY, and OTIF headline cards; availability / performance / OEE by production line; FPY by month and station (the declining station drives the root-cause story); a downtime Pareto by reason code; and OTIF by customer.\n\n\nThe Power BI report surfaces the OEE and root-cause yield story alongside the NASA C-MAPSS reliability / remaining-useful-life view."
-  },
-  {
-    "objectID": "projects/cascadia-medical-devices.html#opportunities-for-future-enhancements",
-    "href": "projects/cascadia-medical-devices.html#opportunities-for-future-enhancements",
-    "title": "Cascadia Medical Devices",
-    "section": "Opportunities for Future Enhancements",
-    "text": "Opportunities for Future Enhancements\n\nA recorded 3-minute walkthrough of the root-cause story.\nA Direct Lake performance writeup on the 5.9M-row model."
-  },
-  {
-    "objectID": "projects/cascadia-medical-devices.html#tech-stack",
-    "href": "projects/cascadia-medical-devices.html#tech-stack",
-    "title": "Cascadia Medical Devices",
-    "section": "Tech Stack",
-    "text": "Tech Stack\n\nSQL Server 2025 T-SQL Python (simdata) Microsoft Fabric PySpark Power BI DAX PowerShell"
-  },
-  {
-    "objectID": "projects/cascadia-medical-devices.html#links",
-    "href": "projects/cascadia-medical-devices.html#links",
-    "title": "Cascadia Medical Devices",
-    "section": "Links",
-    "text": "Links\n\nBuild Repository — SQL DDL, data generation scripts, medallion notebooks\nArchitecture Explainer — schema design decisions and data dictionary\nAbout Cascadia"
-  },
-  {
-    "objectID": "about.html#skills",
-    "href": "about.html#skills",
-    "title": "About Aaron Robbins, AI Analytics Architect",
-    "section": "Skills",
-    "text": "Skills\nThe split below reflects the human and AI roles described in In Practice.\n\n  \n    Tools I work in directly\n    Power BI (data modeling, Power Query/M)TableauQlikSAP BusinessObjectsadvanced ExcelSQL (queries, joins, views, transformations)SAP HANAdimensional/star-schema & semantic modelingETL/ELT & data integrationdata governance & qualityGit / GitHub — version control and pull-request workflowsDatabricks — SQL analysis and validation\n  \n  \n    Tools I specify against and validate\n    PythonDAXDuckDBdbtMicrosoft FabricAzure data platforms\n  \n  \n    KPI & frameworks\n    KPI development & governanceleading/lagging indicator frameworksCritical Data Elements & common data modelsBI rationalizationRequirements definition & user acceptance testingIndependent validation, reconciliation & metric certification\n  \n  \n    Domains\n    healthcare (manufacturing, quality, pharmacy/public-health)ecommerce & retailworkforce/staffingfinancial analytics\n  \n  \n    Program & enablement\n    BI function ownershipanalytics program & portfolio managementAgile (Scrumban) / Scrum Masterstakeholder management across eleven countriesself-service enablementHiring, coaching & team developmentAI-assisted analytics delivery & agent directionData visualization & executive communication\n  \n\n\nSee the portfolio"
-  },
-  {
-    "objectID": "index.html#the-cascadia-portfolio",
-    "href": "index.html#the-cascadia-portfolio",
-    "title": "Aaron Robbins, AI Analytics Architect",
-    "section": "The Cascadia Portfolio",
-    "text": "The Cascadia Portfolio"
-  },
-  {
-    "objectID": "index.html#specify-validate-operate",
-    "href": "index.html#specify-validate-operate",
-    "title": "Aaron Robbins, AI Analytics Architect",
-    "section": "Specify, validate, operate",
-    "text": "Specify, validate, operate"
+    "text": "Links\n\nThe Paper (PDF) — four figures and one table, including two worked examples not shown here\nRepository — manuscript source, figure build scripts, chart review and panel returns\nOEIS A000392 — the sequence, S(n+1, 3)"
   },
   {
     "objectID": "projects/cascadia-dealdesk.html",
@@ -518,11 +469,165 @@
     "text": "Links\n\nAgreement vs. Quoted Price — the exception report, with the materiality threshold control\nCustomer Pricing & Margin — one customer over a period, and the agreement timeline\nBuild Repository — generator, matching rule, validation, and the governance documents\nAbout Cascadia"
   },
   {
-    "objectID": "projects/cascadia-clothing.html",
-    "href": "projects/cascadia-clothing.html",
-    "title": "Cascadia Clothing",
+    "objectID": "index.html#the-cascadia-portfolio",
+    "href": "index.html#the-cascadia-portfolio",
+    "title": "Aaron Robbins, AI Analytics Architect",
+    "section": "The Cascadia Portfolio",
+    "text": "The Cascadia Portfolio"
+  },
+  {
+    "objectID": "index.html#specify-validate-operate",
+    "href": "index.html#specify-validate-operate",
+    "title": "Aaron Robbins, AI Analytics Architect",
+    "section": "Specify, validate, operate",
+    "text": "Specify, validate, operate"
+  },
+  {
+    "objectID": "projects/cascadia-medical-devices.html",
+    "href": "projects/cascadia-medical-devices.html",
+    "title": "Cascadia Medical Devices",
     "section": "",
-    "text": "Retail Analytics\n\n\nCascadia Clothing\n\nThe next Cascadia build — retail and ecommerce analytics, with the stack matched to the problem once the data is chosen.\n\n\n\n\nThe next Cascadia build: retail and ecommerce analytics for an apparel scenario — demand and inventory, merchandising performance, and fulfillment/OTIF. Drawing on my ecommerce BI background, it will extend the Cascadia approach into retail, with the tooling chosen to fit the data and scale. Check back, or follow along on GitHub."
+    "text": "Manufacturing Analytics\n\n\n\n\nProving that a production-grade BI architecture scales from raw sensor data to boardroom OEE dashboards — in a single, reproducible build."
+  },
+  {
+    "objectID": "projects/cascadia-medical-devices.html#overview",
+    "href": "projects/cascadia-medical-devices.html#overview",
+    "title": "Cascadia Medical Devices",
+    "section": "Overview",
+    "text": "Overview\nA full analytics stack for a fictional 3-line medical-device manufacturer, built on ~5.9M synthetic production events across 29 months, paired with real NASA C-MAPSS turbofan run-to-failure sensor data for predictive maintenance. It demonstrates dimensional modeling at scale, a medallion pipeline, and root-cause operational analytics."
+  },
+  {
+    "objectID": "projects/cascadia-medical-devices.html#business-problem",
+    "href": "projects/cascadia-medical-devices.html#business-problem",
+    "title": "Cascadia Medical Devices",
+    "section": "Business Problem",
+    "text": "Business Problem\nManufacturing leaders couldn’t see why on-time delivery was slipping on certain product lines. The data existed but was fragmented across systems with no single, trusted view."
+  },
+  {
+    "objectID": "projects/cascadia-medical-devices.html#architecture",
+    "href": "projects/cascadia-medical-devices.html#architecture",
+    "title": "Cascadia Medical Devices",
+    "section": "Architecture",
+    "text": "Architecture\nThis build is the portfolio’s full enterprise-BI stack — the one Cascadia domain that runs end to end on Microsoft Fabric:\n\n\n\n\nCascadia end-to-end data platform\n\n\n\nSource (SQL Server): CascadiaMES — star schema with 4 fact tables, 8 dimensions, dim_date, ~5.9M rows, plus a separate schema for NASA C-MAPSS sensor data. Loaded reproducibly via PowerShell; DP-600-aligned.\nPipeline (Microsoft Fabric): Bronze → Silver → Gold medallion lakehouse, implemented in PySpark notebooks.\nSemantic model + report (Power BI): Direct Lake connection; DAX measures for OEE, MTBF, defect rate, and on-time-in-full delivery."
+  },
+  {
+    "objectID": "projects/cascadia-medical-devices.html#data-sources",
+    "href": "projects/cascadia-medical-devices.html#data-sources",
+    "title": "Cascadia Medical Devices",
+    "section": "Data Sources",
+    "text": "Data Sources\n\n\n\n\n\n\n\n\n\nSource\nType\nRows\nNotes\n\n\n\n\nCascadiaMES (simulated)\nSQL Server\n~5.9M\nSeed-controlled deterministic generator; 4 fact tables, 8 dimensions\n\n\nNASA C-MAPSS\nPublic (NASA)\n265K cycles\nTurbofan Engine Degradation dataset (FD001–FD004); cited and disclosed"
+  },
+  {
+    "objectID": "projects/cascadia-medical-devices.html#headline-skill-root-cause-analytics-predictive-maintenance",
+    "href": "projects/cascadia-medical-devices.html#headline-skill-root-cause-analytics-predictive-maintenance",
+    "title": "Cascadia Medical Devices",
+    "section": "Headline Skill: Root-Cause Analytics & Predictive Maintenance",
+    "text": "Headline Skill: Root-Cause Analytics & Predictive Maintenance\nThe dataset carries an engineered, discoverable story: a single station’s cycle time drifts up (≈58→69s), dragging First Pass Yield down on one line (≈95.5%→90.2%) and on-time-in-full delivery down on the affected product (≈92%→69%) — while control lines stay flat. The reporting isolates the root cause rather than just showing the symptom.\nThe NASA C-MAPSS layer adds a parallel story: remaining useful life (RUL) modeling on turbofan engine sensor data, surfaced as a reliability/maintenance planning view in the same report."
+  },
+  {
+    "objectID": "projects/cascadia-medical-devices.html#the-report",
+    "href": "projects/cascadia-medical-devices.html#the-report",
+    "title": "Cascadia Medical Devices",
+    "section": "The Report",
+    "text": "The Report\n\n\n\nThe manufacturing analytics report — Power BI. OEE, FPY, and OTIF headline cards; availability / performance / OEE by production line; FPY by month and station (the declining station drives the root-cause story); a downtime Pareto by reason code; and OTIF by customer.\n\n\nThe Power BI report surfaces the OEE and root-cause yield story alongside the NASA C-MAPSS reliability / remaining-useful-life view."
+  },
+  {
+    "objectID": "projects/cascadia-medical-devices.html#opportunities-for-future-enhancements",
+    "href": "projects/cascadia-medical-devices.html#opportunities-for-future-enhancements",
+    "title": "Cascadia Medical Devices",
+    "section": "Opportunities for Future Enhancements",
+    "text": "Opportunities for Future Enhancements\n\nA recorded 3-minute walkthrough of the root-cause story.\nA Direct Lake performance writeup on the 5.9M-row model."
+  },
+  {
+    "objectID": "projects/cascadia-medical-devices.html#tech-stack",
+    "href": "projects/cascadia-medical-devices.html#tech-stack",
+    "title": "Cascadia Medical Devices",
+    "section": "Tech Stack",
+    "text": "Tech Stack\n\nSQL Server 2025 T-SQL Python (simdata) Microsoft Fabric PySpark Power BI DAX PowerShell"
+  },
+  {
+    "objectID": "projects/cascadia-medical-devices.html#links",
+    "href": "projects/cascadia-medical-devices.html#links",
+    "title": "Cascadia Medical Devices",
+    "section": "Links",
+    "text": "Links\n\nBuild Repository — SQL DDL, data generation scripts, medallion notebooks\nArchitecture Explainer — schema design decisions and data dictionary\nAbout Cascadia"
+  },
+  {
+    "objectID": "projects/cascadia-controltower.html",
+    "href": "projects/cascadia-controltower.html",
+    "title": "Cascadia Control Tower",
+    "section": "",
+    "text": "Supply Chain / Distribution-Centre Governance\n\n\n\n\nA distribution centre reports 94% fill rate to Operations, 92% to the merchant team and 87% to Finance. Three numbers, three teams, all arithmetically correct, none reconciled. Meanwhile the thing actually costing money is invisible in all three — an order split across two nodes still counts as filled. This module certifies one definition, prices the leak, and shows why no single split threshold works across two banners.\nFill Rate & Split Cost"
+  },
+  {
+    "objectID": "projects/cascadia-controltower.html#the-problem",
+    "href": "projects/cascadia-controltower.html#the-problem",
+    "title": "Cascadia Control Tower",
+    "section": "The problem",
+    "text": "The problem\nFill rate sounds like one number. It is at least three, and the supply-chain discipline has never settled which one it means — published guidance says plainly that there is no agreed OTIF formula, because the calculation depends on which point of view you are measuring and the level at which the data is stored.\nSo three teams compute three different things from one dataset and each is right:\n\n\n\n\n\n\n\n\n\n\nMetric\nValue\nRead by\nThe question it answers\n\n\n\n\nUnit fill\n94.3%\nOperations\nHow much of the demand did we move?\n\n\nLine fill\n91.6%\nMerchandising\nHow much of the assortment could we serve?\n\n\nOrder fill\n87.2%\nFinance\nDid the customer get what they asked for?\n\n\n\n\nOrder fill is arithmetically the lowest of the three in every period, because an order counts as filled only if every line in it is. The gap between the most forgiving definition and the strictest is 7.0 points — wide enough that Operations can report service improving while Finance reports it flat, both correctly, and the meeting resolves nothing.\nThe second problem is worse, because nothing on that list measures it. An order split across two fulfilment nodes still counts as filled on all three definitions. It is 100% filled, on time, in full — and it costs roughly a second parcel to ship."
+  },
+  {
+    "objectID": "projects/cascadia-controltower.html#the-analytical-payload",
+    "href": "projects/cascadia-controltower.html#the-analytical-payload",
+    "title": "Cascadia Control Tower",
+    "section": "The analytical payload",
+    "text": "The analytical payload\nThe definitional gap and the economic leak are the same phenomenon. Fill rate looks healthiest exactly where splitting is worst, because splitting is how the network achieves fill.\nThat is easy to assert and hard to prove, so the simulation records, for every order, what the same order against the same inventory position would have shipped if splitting were forbidden — the best any single node could have done, evaluated before the real allocation commits. Splitting buys 2.65 points of unit fill. Without that counterfactual the claim is rhetoric; with it, the governance decision has a price.\nShortfall and splitting turn out to be two symptoms of one condition — inventory fragmented relative to what customers put in a basket. Slow-moving styles are ranged at two nodes rather than six, so a basket containing one either reaches for a second node or goes short:\n\n\n\n\nSKU velocity band\nShips short\nUses more than one node\n\n\n\n\nA · fast\n4.4%\n4.2%\n\n\nB · mid\n8.4%\n10.2%\n\n\nC · slow\n9.5%\n17.1%\n\n\n\n\nAnd the same rule produces different economics by banner. The dollar cost of a split barely differs — $5.64 in the off-price banner, $5.18 in the premium one. Its consequence differs by more than three times, because it is charged against a margin that differs by more than three times:\n\nOff-Main (off-price): 12.1% of the gross margin on the order\nAlder & Vance (premium): 3.6%\n\nThere is therefore no single correct split threshold. Any network-wide rule is simultaneously too aggressive for one banner and too permissive for the other. That is a governance finding, not a modelling inconvenience."
+  },
+  {
+    "objectID": "projects/cascadia-controltower.html#the-resolution",
+    "href": "projects/cascadia-controltower.html#the-resolution",
+    "title": "Cascadia Control Tower",
+    "section": "The resolution",
+    "text": "The resolution\nCertify order fill as the service number. Retain line and unit fill as explicitly exploratory, with the reason stated. Add split rate to the same register, so the cost of achieving fill sits next to the fill.\nCertification is not a ranking. An exploratory metric is not a bad metric; it is one the business has agreed not to run on. Retaining the other two definitions and labelling them is the governance act — deleting them would move the disagreement rather than resolve it.\nThe register carries eleven metrics, eight certified. It is generated from the meta blocks on the dbt models that compute the metrics — the same file that defines their tests. Nothing is typed twice, and a --check mode fails the build if a definition drifts from the model behind it. A hand-typed register is documentation; a generated one is engineering."
+  },
+  {
+    "objectID": "projects/cascadia-controltower.html#what-was-built",
+    "href": "projects/cascadia-controltower.html#what-was-built",
+    "title": "Cascadia Control Tower",
+    "section": "What was built",
+    "text": "What was built\nPython generator → DuckDB star schema → dbt Core → static ECharts page.\n\nA seeded generator, 24 months, 379,979 orders across 621,942 lines and six nodes. Same seed, same content hash — re-checked on every validation run.\nInventory held at style and size, which is what lets the three fill rates differ at all. Size brokenness is the commonest reason a real retail line ships incomplete; model stock at style level and every line becomes all-or-nothing.\nNo order is ever labelled “split.” An order splits when the allocator cannot satisfy every line from one node and reaches for a second. The classification is an observed consequence of a documented rule, and the validation suite re-derives it from the shipments alone.\ndbt Core on DuckDB — 6 staging views, 9 marts, 69 data tests.\nA static page with ECharts vendored and the dataset inlined. No build step and no part of the page makes a network call. It is the durable artifact and survives the warehouse being switched off."
+  },
+  {
+    "objectID": "projects/cascadia-controltower.html#three-real-anchors-and-what-they-can-honestly-claim",
+    "href": "projects/cascadia-controltower.html#three-real-anchors-and-what-they-can-honestly-claim",
+    "title": "Cascadia Control Tower",
+    "section": "Three real anchors, and what they can honestly claim",
+    "text": "Three real anchors, and what they can honestly claim\n\n\n\n\n\n\n\n\n\nAnchor\nSource\nWhat it constrains\n\n\n\n\nLabor\nBLS OEWS May 2025, SOC 53-7062, Seattle-Tacoma-Bellevue\nEvery labor dollar costed at a real published wage — $22.95/hr median — across the percentile spread, not a median alone\n\n\nInventory\nUS Census MRTS, department stores, 1992–2026\nThe network runs at 0.97 months of stock against a sector band of 2.03–3.64\n\n\nP&L\nSEC EDGAR XBRL — Macy’s, Kohl’s, Dillard’s\nDC operating cost at 6.83% of shipped sales against a peer SG&A range of 23.7–39.0%\n\n\n\n\nTwo of the three audits bound the model rather than matching it, and the page says so. Census inventories cover entire department stores, most of whose stock sits on selling floors this module never simulates — so sitting below the band is the correct answer, not a miss. Fulfilment cost is not separately disclosed by any public department store; it sits inside SG&A alongside stores, marketing and corporate. Both are weaker claims than a match, and stating that is the point.\nAn audit that cannot fail is not an audit. Each is a pure function of measured numbers, so the suite hands each one deliberately wrong values and confirms it trips — inventory inflated past the sector band, seasonality flattened, cost inflated past peer SG&A, cost cut to a rounding error, splits made uniform, concentration reversed. All six trip, and that result is recorded next to the real one."
+  },
+  {
+    "objectID": "projects/cascadia-controltower.html#validation-a-blind-reading-panel",
+    "href": "projects/cascadia-controltower.html#validation-a-blind-reading-panel",
+    "title": "Cascadia Control Tower",
+    "section": "Validation: a blind reading panel",
+    "text": "Validation: a blind reading panel\nThe portfolio’s visualization standard requires that charts be read by people who do not know the finding before they ship. A four-seat panel ran blind against this module. The seats saw seven rendered chart images by absolute path and were told those files were the only thing they could open — no brief, no build notes, no source data, no surrounding prose, and no statement of the intended finding. They ran in parallel and could not see each other’s returns.\nThe roster is cast from the decision the module serves, not from a template:\n\n\n\n\n\n\n\n\nSeat\nWhy this seat exists\n\n\n\n\nDirector of DC Operations, 16 yrs\nOwns the service number the decision would certify, and whether what drags it down is inside his four walls or upstream in inventory placement\n\n\nDirector of Supply Chain Finance, 11 yrs\nOwns the margin the service costs and sets the threshold. Tests every cost for whether it is incremental cash\n\n\nVP Merchandise Planning, off-price banner, 19 yrs\nThe banner the threshold lands hardest on — and deliberately the room’s least analytics-literate real reader\n\n\nVisualization reader\nCanvas only. No tables, no arithmetic. Judges whether the picture carries the claim\n\n\n\n\nEach returned four fixed items per chart: what they would say about it an hour later, one number they would quote and where on the canvas they got it, the question they would ask, and what they went looking for and could not find.\nThey returned 25 findings. 20 were dispositioned as defects, 13 fixed, 7 accepted with reasons recorded, 5 rejected as preferences. These charts had already been corrected once — and four in five of the panel’s defects were still uncaught.\nThree of them invalidated a headline, and none was visible to any automated check:\n\nA title claimed “the same $5.46 second parcel.” It is not the same: $5.64 and $5.18 are, and $5.46 is the blend of them. All three domain seats independently distrusted the figure — the merchant seat said she had “been handed the bad end of an average.” She was right, and the title now names both.\nA chart’s headline turned on which of two fulfilment centres was “primary,” and the chart never said. Against one the claim was true; against the other it was false. The truth of the headline rested on a fact the picture withheld.\nA “dips in the same season” claim compared against a series that was never drawn. The real month-of-year comparison was already in the data and already being tested against — it just was not on the canvas. It is now.\n\nThe strongest signal was convergence rather than eloquence. All three domain seats independently refused to repeat one chart’s finding until someone told them whether one fulfilment network against whole department-store companies was like-for-like. The page already answered them, clearly and correctly — in the prose, not on the chart. The disclosure existed; the chart was silent about something the page knew.\nThat is the value of the exercise, and it is why the panel is worth its cost: nothing about the analysis was wrong. What was wrong was what a reader could see."
+  },
+  {
+    "objectID": "projects/cascadia-controltower.html#honest-limits",
+    "href": "projects/cascadia-controltower.html#honest-limits",
+    "title": "Cascadia Control Tower",
+    "section": "Honest limits",
+    "text": "Honest limits\n\nThe operational data is invented. Every fill rate, split rate and dollar describes a simulation. The generator is not evidence about the world.\nTwo of the three realism audits bound rather than match, for scope reasons stated above and on the page.\nThe counterfactual is modelled, not measured. It is registered as exploratory and must never be reported as achieved service.\nThe calibration source is not named, and that costs reproducibility. Scale and mix parameters draw on one real department-store operator’s published filings; that filer is never named, so this one input is attested rather than reproducible. The three realism audits deliberately do not depend on it.\nReturns and reverse logistics are excluded on purpose — the largest documented cost in the research, and the natural Phase 2.\nA calibration target was missed and is reported missed, with the three ways of forcing it that were tried and rejected.\nThe shipping render has not itself been panelled. The panel read the previous version; the thirteen fixes made in response are author work, unread by anyone blind.\nThere is no live BigQuery or Looker Studio view. The warehouse ships as DuckDB. Said plainly rather than implied by omission."
+  },
+  {
+    "objectID": "projects/cascadia-controltower.html#tech-stack",
+    "href": "projects/cascadia-controltower.html#tech-stack",
+    "title": "Cascadia Control Tower",
+    "section": "Tech Stack",
+    "text": "Tech Stack\n\nPython pandas DuckDB dbt Core Star Schema Apache ECharts Static HTML / JS WCAG 2.2 AA target (unverified) GitHub Pages Git"
+  },
+  {
+    "objectID": "projects/cascadia-controltower.html#disclosure",
+    "href": "projects/cascadia-controltower.html#disclosure",
+    "title": "Cascadia Control Tower",
+    "section": "Disclosure",
+    "text": "Disclosure\nEvery order, style, size, shipment, labor hour and dollar in this module is synthetic, produced by a seeded generator committed to the repository. Alder & Vance and Off-Main are invented banners of an invented operator, and no real company is the subject of this analysis. The three public datasets that constrain the generator — BLS OEWS wages, US Census MRTS retail inventories, and the SEC EDGAR XBRL filings of Macy’s, Kohl’s and Dillard’s — are real, and are named wherever they are used; they serve as external benchmarks, not as subjects. Independent portfolio project, not affiliated with or endorsed by any company, and not based on any non-public information. It illustrates a distribution-centre governance design on invented operational data only."
+  },
+  {
+    "objectID": "projects/cascadia-controltower.html#links",
+    "href": "projects/cascadia-controltower.html#links",
+    "title": "Cascadia Control Tower",
+    "section": "Links",
+    "text": "Links\n\nFill Rate & Split Cost — seven charts, the certified metric register, and the realism audits\nBuild Repository — generator, dbt project, validation suite, and the governance documents\nAbout Cascadia"
   },
   {
     "objectID": "projects/cascadia-operating-charter.html#one-screen",
@@ -616,39 +721,67 @@
     "text": "10 · What I don’t know yet\nPrinciple: you don’t know all the answers. Find those who do.\nWhat I would ask the sponsor before believing any of the above, in the order it matters:\n\nWho does each person report to today, and what stays with their former managers?\nWhat existing duties can stop or change to fund review, stewardship and coverage, and what authority and budget does this seat carry?\nDoes one complaint-handling system serve every business unit, or several, and who owns the platform?\nDoes Quality Systems or IT already run a validation function for quality-system software that the team’s reviewers should plug into?\nDoes a divisional data governance forum already exist to join?\nWho owns after-hours decisions and the manual fallback when a statutory feed fails today?\nWhich approved environment may process complaint text and controlled documents for AI, under what access and supplier arrangements?\nHas a reorganization already been announced to the team?\nDoes the division have a quality metrics dashboard the scorecard should sit inside?\nOf the AI uses, which is first, how should its outputs be validated before anyone relies on them, and what should be different at six months and at twelve?\n\nWhat would change the plan\n\nSplit complaint systems: the first deliverable becomes the dictionary alone.\nExisting validation function: the reviewers become its members.\nAnnounced reorganization: the day-30 hypothesis becomes the design.\nEarlier structure answer needed: the day-60 operating arrangements are the answer; the day-90 document is the evidence.\nNo capacity for the additional responsibilities: reduce scope before reducing the standard.\n\n\nA win for a person is a win for the whole team.\n\n\n▎ Sources: the author’s record (two teams led, 2014 to 2026; the sites and stakeholder figures are the author’s own, not independently audited) · the Cascadia modules and Build by Build on this site · FDA software-assurance guidance, Feb 2026 · as of 2026-10-02 · marks: Demonstrated, Adapted, Proposed · nothing here names a person or a company"
   },
   {
-    "objectID": "projects/sibling-conflict.html",
-    "href": "projects/sibling-conflict.html",
-    "title": "The Combinatorics of Sibling Conflict",
+    "objectID": "projects/cascadia-bi-migration.html",
+    "href": "projects/cascadia-bi-migration.html",
+    "title": "Cascadia BI Migration",
     "section": "",
-    "text": "Mathematics · A pet project\n\n\n\n\nI have four kids, each two years apart, and I grew up with only one sibling. The number of ways they could get into a fight seemed never-ending, so I counted it. The answer for four is 25.\nRead the Paper (PDF) Repository\nPreprint — queried to The Mathematical Intelligencer on 2026-08-12, reply pending. Not published, not peer-reviewed. Revised since the query, so the PDF here is newer than the one the editors have; the as-queried version is kept in the repository."
+    "text": "BI Leadership / Metric Governance\n\n\n\n\nHow I’d run a Tableau → AI-native BI migration: retire self-serve reporting for the general population, migrate the dashboards that actually matter, and stand up a certified metric layer so the numbers the business runs on have one owned definition. An illustrative program design — company-agnostic, no confidential information."
   },
   {
-    "objectID": "projects/sibling-conflict.html#the-question",
-    "href": "projects/sibling-conflict.html#the-question",
-    "title": "The Combinatorics of Sibling Conflict",
-    "section": "The question",
-    "text": "The question\nA conflict configuration is an unordered pair of disjoint, nonempty subsets of the n children — the two sides — with everyone else uninvolved. That third category is the interesting part: a child can be on side A, on side B, or out of it entirely."
+    "objectID": "projects/cascadia-bi-migration.html#the-scenario",
+    "href": "projects/cascadia-bi-migration.html#the-scenario",
+    "title": "Cascadia BI Migration",
+    "section": "The Scenario",
+    "text": "The Scenario\nA high-growth company runs ~500 dashboards on a legacy BI tool — but fewer than 100 are actually used, and only ~20–25 are heavily used. A license renewal is the forcing function: renew for the whole population at full cost, or migrate the reporting that matters onto a modern, AI-assisted BI platform (sitting on the existing cloud data warehouse) and renew lean for a handful of admins.\nThe trap in a migration like this is treating it as a copy job. Rebuilding 500 dashboards on uncertified metrics just moves the technical debt to a new tool. The program below does the opposite: certify the numbers first, migrate only what’s used, and make parity QA — proving the new number equals the trusted old number — the actual deliverable."
   },
   {
-    "objectID": "projects/sibling-conflict.html#the-result",
-    "href": "projects/sibling-conflict.html#the-result",
-    "title": "The Combinatorics of Sibling Conflict",
-    "section": "The result",
-    "text": "The result\nEach child goes to side A, side B, or neither, giving 3n assignments. Drop the ones where a side is empty (2·2n − 1, by inclusion–exclusion), halve it because the labels A and B are interchangeable, and you get:\n\\[C(n) = \\frac{3^n - 2 \\cdot 2^n + 1}{2}\\]\nWhich is not an ad hoc expression — it’s S(n+1, 3), a Stirling number of the second kind, OEIS A000392.\nThe obvious thing to compare it against is Bossard’s 1945 count of family relationships, n(n−1)/2. I had those two side by side as rival quantities until a reader pointed out that they aren’t: a sibling pair is precisely a configuration in which both sides are single children. The pairs don’t run alongside C(n), they sit inside it. Everything else in C(n) is a split where at least one side is a bloc.\n\n\n\n\n\n\n\nAll six ways three children can take sides. The three one-against-one cases in the top row are exactly the three sibling pairs — the subset drawn rather than asserted.\n\n\n\nConflict configurations C(n) = S(n+1, 3), against the one-against-one configurations they contain, n(n−1)/2 — Bossard’s sibling pairs. All values exact.\n\n\n\n\n\n\n\nChildren n\nConflict configurations C(n)\nOne against one, n(n−1)/2\n\n\n\n\n1\n0\n0\n\n\n2\n1\n1\n\n\n3\n6\n3\n\n\n4\n25\n6\n\n\n5\n90\n10\n\n\n6\n301\n15\n\n\n7\n966\n21\n\n\n8\n3,025\n28\n\n\n\nOf the 25 ways four children can take sides, 6 are one against one. Of the 3,025 ways eight children can, 28 are. The containing space grows exponentially; the thin slice of it where nobody sides with anybody grows quadratically.\n\n\n\n\n\n\n\nThe range most families are actually in, n = 1 to 4, with every value readable.\n\n\n\n\n\n\n\n\n\nThe same two counts out to n = 8, where the shape of the growth takes over."
+    "objectID": "projects/cascadia-bi-migration.html#guiding-principles",
+    "href": "projects/cascadia-bi-migration.html#guiding-principles",
+    "title": "Cascadia BI Migration",
+    "section": "Guiding Principles",
+    "text": "Guiding Principles\n\nCertified layer first, dashboards second. A migrated dashboard built on an undefined metric just relocates the problem. Define the number, then build on it.\nMigrate what’s used; retire the rest on a published date. Most of the ~500 dashboards should be retired, not moved.\nTwo tiers, always labeled. Certified metrics for decisions; exploratory clearly marked as not-yet-locked.\nParity QA is the deliverable. With AI-assisted, prompt-driven rebuilds, construction is cheap — the value is proving the new number matches the trusted old one, or is correctly different and documented why.\nNo big-bang. Wave-by-wave cutover, each with hypercare.\nPartner, don’t turf-war. BI owns definitions, the context layer, and QA; platform engineering owns the warehouse and pipelines; data science owns the AI-platform depth.\nGovernance, not gatekeeping. Enable self-service on a trusted base rather than becoming the bottleneck everyone routes around."
   },
   {
-    "objectID": "projects/sibling-conflict.html#what-it-doesnt-claim",
-    "href": "projects/sibling-conflict.html#what-it-doesnt-claim",
-    "title": "The Combinatorics of Sibling Conflict",
-    "section": "What it doesn’t claim",
-    "text": "What it doesn’t claim\nIt counts a possibility space — not how often siblings actually fight, how badly, or how any of it turns out. Plenty of big families are close and plenty of small ones aren’t.\nIt’s also not a novelty claim over the field. Bossard (1945) counted family relationships and Kephart (1950) extended that to subgroupings; the paper claims only to extend that line to opposing-sides configurations, and to say plainly that Bossard’s count sits inside the new one rather than beside it.\nThe counts were verified two ways — brute-force enumeration of all 3n assignments for n = 1–8, and the closed form against OEIS. The figures went through four rounds of blind reading panels; the third is what caught the subset error above. The records are in the repository."
+    "objectID": "projects/cascadia-bi-migration.html#the-plan",
+    "href": "projects/cascadia-bi-migration.html#the-plan",
+    "title": "Cascadia BI Migration",
+    "section": "The Plan",
+    "text": "The Plan\n\n\n\n\nNorth Star: by the renewal deadline, legacy-BI reporting is retired for the general population (~150 → ~5 licenses); the ~20–25 heavily-used dashboards are migrated and certified on a trusted metric layer in the new platform.\n\n\n\nMO 1\n\n\nMO 2\n\n\nMO 3\n\n\nMO 4\n\n\nMO 5\n\n\nMO 6\n\n\n\n\n0 · Mobilize & AlignWk 1–2\n\n\n\nMobilize\n\n\n\n\n\n1 · Discover & InventoryWk 2–5\n\n\n\nDiscover & Inventory\n\n\n\n\n\n2 · Govern & CertifyWk 4–8\n\n\n\nGovern & Certify\n\n\n\n\n\n3 · PilotWk 7–10\n\n\n\nPilot\n\n\n\n\n\n4 · Wave MigrationWk 9–20\n\n\n\nWave Migration (by department / value)\n\n\n\n\n\n5 · Sunset & RenewalWk 18–24\n\n\n\nSunset & Renew (~5 licenses)\n\n\n\n\n\nGovernance & QAcontinuous\n\n\n\ncertified layer · parity QA (ongoing)\n\n\n\n\n\nHypercarerolling\n\n\n\n2–4 wks after each wave\n\n\n\n\n\n\n\n\n\nG0mandate + seam\n\n\n\n\n\n\n\nG1backlog + retire list\n\n\n\n\n\n\n\nG2catalog v1\n\n\n\n\n\n\n\nG3pilot adopted\n\n\n\n\n\n\n\nG4ready to sunset\n\n\n\n\n\n\n\nG5renewal\n\n\n\n\n Sequential phase (has an exit gate)  Pilot (proof of the motion)  Continuous track  Decision gate (go/no-go)\n\n\n\nFront-loaded discovery and governance; migration waves through the middle; sunset lands on the renewal deadline. Governance and QA run continuously once stood up, and bars overlap by design."
   },
   {
-    "objectID": "projects/sibling-conflict.html#links",
-    "href": "projects/sibling-conflict.html#links",
-    "title": "The Combinatorics of Sibling Conflict",
-    "section": "Links",
-    "text": "Links\n\nThe Paper (PDF) — four figures and one table, including two worked examples not shown here\nRepository — manuscript source, figure build scripts, chart review and panel returns\nOEIS A000392 — the sequence, S(n+1, 3)"
+    "objectID": "projects/cascadia-bi-migration.html#phases-exit-gates",
+    "href": "projects/cascadia-bi-migration.html#phases-exit-gates",
+    "title": "Cascadia BI Migration",
+    "section": "Phases & Exit Gates",
+    "text": "Phases & Exit Gates\n\n\n\n\n\n\n\n\n\nPhase\nWeeks\nObjective\nExit gate\n\n\n\n\n0 · Mobilize & Align\n1–2\nConfirm scope, mandate, and the real state of the platform + warehouse\nCharter signed; BI / platform-eng / data-science seam agreed in writing\n\n\n1 · Discover & Inventory\n2–5\nKnow what exists, what’s used, and what the business actually runs on\nPrioritized backlog + retire list approved; top-15 metric shortlist\n\n\n2 · Govern & Certify\n4–8\nStand up the trusted metric layer the platform consumes\nCertified Metric Catalog v1; parity-QA process ratified\n\n\n3 · Pilot\n7–10\nProve the motion end-to-end with a friendly, high-value area\nPilot adopted; parity signed off; per-dashboard runbook validated\n\n\n4 · Wave Migration\n9–20\nMigrate the used dashboards in prioritized waves\nAll used dashboards migrated & certified; only long-tail remains\n\n\n5 · Sunset & Renewal\n18–24\nTurn legacy BI off for the general population; renew lean\nGeneral population off legacy BI; ~5-license renewal executed"
+  },
+  {
+    "objectID": "projects/cascadia-bi-migration.html#risk-register",
+    "href": "projects/cascadia-bi-migration.html#risk-register",
+    "title": "Cascadia BI Migration",
+    "section": "Risk Register",
+    "text": "Risk Register\n\n\n\n\n\n\n\n\nRisk\nImpact\nMitigation\n\n\n\n\nStakeholder outreach never gets prioritized\nHigh — discovery stalls the whole plan\nMake it the Phase-1 headline; short structured interviews; executive air cover to secure time\n\n\n“Same number, different answer” after rebuild\nHigh — kills trust in the new platform\nCertify the metric before rebuild; parity QA every dashboard; label board-vs-operating differences explicitly\n\n\nRefresh-lag surprises users expecting real-time\nMedium\nSet as-of expectations in the semantic layer; match cadence to the decision; escalate true real-time needs to engineering\n\n\nAI skeptics / “the tool is wrong”\nMedium\nMost “wrong” is an undefined metric — show the certified definition + parity, and win skeptics one number at a time\n\n\nTurf friction over the context layer\nMedium\nAgree the seam explicitly at G0; co-own the context layer — BI brings business definitions, data science brings platform depth\n\n\nHidden legacy tech debt (“nobody knows how it was built”)\nMedium\nTreat undocumented dashboards as retire-candidates unless a user defends them; don’t faithfully reproduce debt\n\n\nScope creep (migrate all 500 / gold-plate)\nMedium\nRetire-by-default; migrate only used; keep exploratory cheap and clearly labeled"
+  },
+  {
+    "objectID": "projects/cascadia-bi-migration.html#success-metrics",
+    "href": "projects/cascadia-bi-migration.html#success-metrics",
+    "title": "Cascadia BI Migration",
+    "section": "Success Metrics",
+    "text": "Success Metrics\n\nLicense reduction: ~150 → ~5 by renewal (the headline).\nDashboards: # migrated & certified vs. # retired vs. # remaining (target: 100% of used migrated).\nCertified metrics: count in the catalog, each with a definition, source, and owner.\nAdoption: active users on the new versions; legacy usage trending to zero for the general population.\nTrust: definitional disputes raised vs. resolved; parity pass-rate at cutover.\nCost: license spend avoided; warehouse-refresh savings from governance.\nCycle: time-to-migrate per dashboard, trending down as the runbook matures."
+  },
+  {
+    "objectID": "projects/cascadia-bi-migration.html#skills-demonstrated",
+    "href": "projects/cascadia-bi-migration.html#skills-demonstrated",
+    "title": "Cascadia BI Migration",
+    "section": "Skills Demonstrated",
+    "text": "Skills Demonstrated\nBI program leadership and delivery · metric governance and certification (one definition, source, and owner per number) · stakeholder management and change enablement across non-technical teams (sales, clinical ops, finance, RevOps) · parity QA for AI-generated queries · cross-functional partnership with platform engineering and data science · phased delivery with explicit go/no-go gates.\n\nAn illustrative program design demonstrating how I approach a BI platform migration and metric-governance program. Tools referenced are generic; no proprietary or confidential information is included."
+  },
+  {
+    "objectID": "projects/cascadia-build-by-build.html",
+    "href": "projects/cascadia-build-by-build.html",
+    "title": "Build by Build",
+    "section": "",
+    "text": "Portfolio / Evidence inventory / Case study\n      Build by Build.\n      An inventory of the tests behind the portfolio.\n      Eleven independent projects, brought into one view. Trace the checks each build carried, the results they recorded and the limits that remain.\n      \n        Explore the evidence matrix ↗\n        What changed ↓\n      \n    \n    \n      A route through the build\n      Open a cell.Follow the evidence.\n      Choose a build and a kind of check.Read the recorded outcome and its scope.Follow the artifact or public summary.\n      Start with the comparison ↗\n    \n  \n\n  \n    01 / Portfolio11Independent builds, ordered by first commit\n    02 / Vocabulary15Test-surface definitions, with evidence and limits\n    03 / Extension1Additional definition introduced with Claim Integrity\n  \n  \n    Why this existsWhat changedHow it worksTesting and limitsBuild forward\n  \n\n  \n    The problemMake the evidenceeasier to inspect.Separate project pages explain individual builds. A shared inventory makes their controls comparable without turning the portfolio into a ranking.\n    \n      01Find the checkRebuilds, source governance, numerical checks, presentation review and operation sit in a common vocabulary.\n      02Read its actual stateA report can exist while a check fails, remains deferred or covers only part of the requirement. Its presence alone cannot establish a pass.\n      03Keep the historyThe original ten builds retain every recorded cell. Older projects are not retrofitted to fill the table, and an absent historical artifact creates no remediation debt.\n    \n  \n\n  \n    Reading the comparisonFive states.A clearer distinction.Shape and color carry the state together. Select a mark in the matrix for the path, recorded result and available evidence.\n    \n      ●Artifact recordedA qualifying artifact was recorded. Its scope and actual outcome still matter.\n      ◐Limited evidenceThe record retains a failure, deferral, open item or other limit. Completion is not established.\n      −Not carriedThe original inventory did not record a qualifying artifact for that surface.\n      ?Not assessedThe retained evidence cannot establish presence or absence against the additional definition.\n      ○Not applicableThe requirement does not apply at this build scope or review phase. It is not counted as a pass or an absent artifact.\n    \n    This is a categorical inventory. Artifact counts are not quality percentages, maturity scores or business-performance measures.\n  \n\n  \n    The Claim Integrity extensionExpected work.Completed checks.The original matrix covered ten builds and fourteen surfaces. Claim Integrity adds a build and the expected-event definition, while retaining the earlier evidence.\n    \n      15 / OperationWhat should have arrived?Expected event accounting starts from independently retained triggering facts. A claim never constructed or a promised response never received remains expected work, with its cutoff and timing basis.The obligation itself is explicit, extending population reconciliation beyond the records that arrived.Read the counting rule ↗\n      Completed / Current checklistWhat passed, at which scope?Claim Integrity records 98/98 applicable golden-fixture variants, with 649/649 assertions compared; 81/81 applicable public diagnostic injections; and 22,173/22,173 numerical cells matching.The chart review and restricted four-seat simulated panel are complete. Scheduled operation is N/A for the frozen snapshot.Read the completed checks ↗\n    \n    The ten new cells for earlier builds are not assessed. The original fourteen-column inventory cannot settle the additional capability, and no first-ever capability claim is made. This is an addition to this portfolio inventory, not a change to the shared standards repository.\n  \n\n  \n    The implementationOne retained baseline.A traceable extension.Python combines local JSON records into a static HTML, CSS and JavaScript page. The same inventory feeds the homepage count and miniature.\n    \n      01 / RetainOriginal freezeThe ten-build inventory and its design-standard history keep their October 7 freeze.\n      02 / ExtendPinned evidenceClaim Integrity's row adds source identities, recorded outcomes and their scope.\n      03 / SeparateArtifact and resultA dedicated evidence register keeps a path distinct from the conclusion it can support.\n      04 / RenderPage and miniatureA deterministic builder renders the comparison; the website consumes the same extended inventory.\n    \n    \n      A table that can be readReal row and column headers preserve context. Build and group filters narrow the comparison; sticky headers and build names stay visible while scrolling.\n      Evidence within reachKeyboard-operable cells open the evidence panel with the path, recorded outcome, scope and available artifact or verification summary.\n      A small static stackLocal JSON and a static page fit a categorical comparison. No chart library or database is needed for this inventory.\n    \n    Architecture and provenance\n      Original baselinedata/builds.json and data/standard.json retain their October 7 freeze at 66b9de6. No reread or retrofit of those ten repositories is implied.Claim Integrity extensionRepository evidence is pinned to 9e21fc7. Recorded outcomes come from the frozen public verification snapshot. Served snapshot bytes and later repository artifact bytes retain separate identities where they differ.Deterministic inventorysrc/extend_inventory.py combines the baseline and authored extension. Check mode verifies the unchanged baseline, extension hashes, row and column shape, and explicit not-assessed states.Publication buildersrc/build_expanded_page.py renders the matrix, definitions, scope notes and historical design-standard lane. Website counts and its miniature use the same expanded inventory.\n      The extension is additive. It does not claim all eleven repositories were audited on one date.Inspect the definitions and provenance ↗\n    \n  \n\n  \n    Testing and scopeState what was checked.Keep the limits visible.Focused integration checks support this interface update. They do not replace the underlying builds' assurance records or certify the effectiveness of their controls.\n    \n      This integrationWhat was checkedPreservation of all 140 original matrix cells.Ten explicit not-assessed cells in the additional legacy column.Deterministic output, recorded outcomes and internal destinations.Responsive rendering, navigation, filters and keyboard interaction.Check receipts accompany the candidate. The original inventory's validation and panel records remain historical evidence.\n      InterpretationWhat the checks establishThe retained inventory can be reproduced, its evidence can be followed and its current interface can be reviewed.An earlier panel did not review this redesigned layout. No new blind panel or assurance cycle is claimed for this UI update.A recorded artifact can carry failed, blocked, deferred, open or historical results. Those states remain visible.\n    \n    Claim Integrity / Current scopeCompleted checks retain their boundaries.The current checklist records 152 passes and six N/A requirements. All applicable fixture variants pass, and the second derivation matched all 22,173 published cells.The chart review and restricted four-seat simulated panel are complete, with six fixes and no open actionable findings. Simulated readers on one model service and workstation do not establish certified blindness or human usability.The snapshot has no live edge. Scheduled operation is N/A; real public readback becomes required at publication. The original historical outcomes remain preserved.Read the Claim Integrity case study ↗\n  \n\n  \n    Build forwardWhat a next iterationcould establish.These are future investigations, not work represented as completed in this inventory.\n    01 / Earlier buildsWhich older artifacts meet the additional definition?Inspect the earlier candidate artifacts under an explicit scope. Presence or absence needs evidence; it cannot be inferred from the old fourteen columns.02 / Future candidateDetection evaluation.Outside the current test matrix for all eleven builds. Future work could establish independent custody, a complete held-out fault roster, clean opportunities and timing-aware scoring.The historical unblinded attempt met must-catch in 20/26 represented classes, with six missed targets and ten unrepresented classes. These exploratory results do not establish final-control effectiveness.Read the future candidate and retained context ↗\n  \n\n  Explore the workChoose a cell.Read what it supports.Open Build by Build ↗Build repository ↗About Cascadia ↗\n  Independent portfolio projects, not client work. Synthetic data is labeled by the build that uses it. No score or business-performance claim is inferred from this inventory."
   },
   {
     "objectID": "projects/cascadia-matter-ledger.html",
@@ -798,143 +931,10 @@
     "text": "Links\n\nContracted is not billable — the live module: four charts, the decision they serve, and what the page refuses to show\nBuild Repository — the normative rules document, both derivation paths, the golden fixture, the four gates, the reading-panel disposition and the decision record\nAbout Cascadia"
   },
   {
-    "objectID": "projects/cascadia-pharmacy.html",
-    "href": "projects/cascadia-pharmacy.html",
-    "title": "Cascadia Pharmacy",
-    "section": "",
-    "text": "Healthcare / Pharmacy Analytics\n\n\n\n\nTurning messy federal public data — CMS Part D suppressed cells, CDC VaxView age-band mismatches — into a clean star schema and an interview-ready GLP-1 growth story."
-  },
-  {
-    "objectID": "projects/cascadia-pharmacy.html#overview",
-    "href": "projects/cascadia-pharmacy.html#overview",
-    "title": "Cascadia Pharmacy",
-    "section": "Overview",
-    "text": "Overview\nA pharmacy-growth analytics stack built on real public data — CMS Medicare Part D drug spending and CDC adult immunization coverage — applying the Cascadia approach to healthcare. It’s also a deliberate showcase of cleaning messy, incomplete real-world data."
-  },
-  {
-    "objectID": "projects/cascadia-pharmacy.html#business-problem",
-    "href": "projects/cascadia-pharmacy.html#business-problem",
-    "title": "Cascadia Pharmacy",
-    "section": "Business Problem",
-    "text": "Business Problem\nTwo of the biggest growth areas in retail pharmacy are GLP-1 medications and immunization services. Both questions — where is GLP-1 spend going, and where are the immunization coverage gaps — live in public datasets that are real, valuable, and genuinely messy."
-  },
-  {
-    "objectID": "projects/cascadia-pharmacy.html#architecture",
-    "href": "projects/cascadia-pharmacy.html#architecture",
-    "title": "Cascadia Pharmacy",
-    "section": "Architecture",
-    "text": "Architecture\nLocal SQL Server star schema → Power BI — a personal-scale build on public data, with no cloud lakehouse in the loop.\nSource layer: CascadiaRx SQL Server star schema — 5 dimension tables + 2 fact tables.\n\nfact_partd_drug_spend (339 rows, grain: drug × year 2020–2024, CMS Part D data)\nfact_immunization_coverage (24,596 rows, grain: vaccine × geography × demographic × season, CDC VaxView)\n\nStaging: a Python raw → clean layer — currency-string parsing, drug-name normalization, and suppression handling; suppressed values are flagged, never zero-filled.\nSemantic model + report: Power BI — the GLP-1 Growth Story page. An Immunization Coverage & Access page is a planned enhancement."
-  },
-  {
-    "objectID": "projects/cascadia-pharmacy.html#data-sources",
-    "href": "projects/cascadia-pharmacy.html#data-sources",
-    "title": "Cascadia Pharmacy",
-    "section": "Data Sources",
-    "text": "Data Sources\n\n\n\n\n\n\n\n\n\nSource\nType\nRows\nNotes\n\n\n\n\nCMS Medicare Part D Spending by Drug\nFederal (CMS)\n14,536 raw → 339 filtered\nWide-format CSV, 2020–2024 annual columns; filtered to antidiabetic/obesity drug classes\n\n\nCDC FluVaxView\nFederal (CDC / Socrata)\n100K raw → 24,596 filtered\nAdult flu vaccination coverage by state × age × season\n\n\nCDC RSVVaxView\nFederal (CDC)\nTBD\nAdult RSV coverage — planned enhancement\n\n\nCDC COVIDVaxView\nFederal (CDC)\nTBD\nAdult COVID coverage — planned enhancement\n\n\n\nAttribution: - CMS Part D data: Centers for Medicare & Medicaid Services — public domain federal data. - CDC VaxView: Centers for Disease Control and Prevention — public domain federal data."
-  },
-  {
-    "objectID": "projects/cascadia-pharmacy.html#headline-skill-cleaning-messy-incomplete-data",
-    "href": "projects/cascadia-pharmacy.html#headline-skill-cleaning-messy-incomplete-data",
-    "title": "Cascadia Pharmacy",
-    "section": "Headline Skill: Cleaning Messy & Incomplete Data",
-    "text": "Headline Skill: Cleaning Messy & Incomplete Data\nReal government data isn’t clean: CMS suppresses small-cell counts (blanks/asterisks), spend arrives as currency strings, drug names vary in casing, and CDC suppresses or flags unstable estimates for small samples. The pipeline preserves that reality and handles it honestly — suppressed values are flagged, never silently zero-filled — and the report surfaces a “suppressed records” counter so the audience understands why a national total doesn’t equal the sum of states.\n\nKey Findings\n\nGLP-1 medications are the standout growth story in Medicare Part D: class spend roughly tripled from ~$7B (2020) to $22B+ (2023) — about $54B cumulative over 2020–2023, with the latest year up ~70% YoY.\nThe growth is driven by both volume and cost — more beneficiaries and rising cost per beneficiary, not just price increases. Trulicity and Ozempic lead the class."
-  },
-  {
-    "objectID": "projects/cascadia-pharmacy.html#the-report",
-    "href": "projects/cascadia-pharmacy.html#the-report",
-    "title": "Cascadia Pharmacy",
-    "section": "The Report",
-    "text": "The Report\n\n\n\nGLP-1 Growth page — Power BI. KPI cards for cumulative spend, YoY growth, beneficiaries, and cost per beneficiary; spend trend 2020–2023; brand-level breakdown; and a suppressed-data disclosure so totals stay honest.\n\n\nA recorded walkthrough is a planned enhancement."
-  },
-  {
-    "objectID": "projects/cascadia-pharmacy.html#opportunities-for-future-enhancements",
-    "href": "projects/cascadia-pharmacy.html#opportunities-for-future-enhancements",
-    "title": "Cascadia Pharmacy",
-    "section": "Opportunities for Future Enhancements",
-    "text": "Opportunities for Future Enhancements\n\nAn Immunization Coverage & Access page (CDC VaxView) covering flu, RSV, and COVID adult coverage by state.\nA recorded walkthrough of the GLP-1 growth story."
-  },
-  {
-    "objectID": "projects/cascadia-pharmacy.html#tech-stack",
-    "href": "projects/cascadia-pharmacy.html#tech-stack",
-    "title": "Cascadia Pharmacy",
-    "section": "Tech Stack",
-    "text": "Tech Stack\n\nSQL Server 2025 T-SQL Python CMS Part D Data CDC VaxView Power BI DAX PowerShell"
-  },
-  {
-    "objectID": "projects/cascadia-pharmacy.html#links",
-    "href": "projects/cascadia-pharmacy.html#links",
-    "title": "Cascadia Pharmacy",
-    "section": "Links",
-    "text": "Links\n\nAbout Cascadia"
-  },
-  {
-    "objectID": "projects/cascadia-staffing.html",
-    "href": "projects/cascadia-staffing.html",
-    "title": "Cascadia Staffing",
-    "section": "",
-    "text": "Healthcare / Staffing Marketplace Analytics\n\n\n\n\n21 million daily staffing records across 14,362 U.S. nursing facilities — contract vs. employee hours by role, per facility, per day — answering how big the contingent-labor market is, where it concentrates, and why demand is unplannable."
-  },
-  {
-    "objectID": "projects/cascadia-staffing.html#overview",
-    "href": "projects/cascadia-staffing.html#overview",
-    "title": "Cascadia Staffing",
-    "section": "Overview",
-    "text": "Overview\nA marketplace-labor analytics stack built on the CMS Payroll-Based Journal (PBJ) Daily Nurse Staffing dataset — the auditable, payroll-derived record of every U.S. skilled nursing facility’s daily staffing. It applies the Cascadia approach to workforce economics: the employee-vs-contract labor mix, staffing volatility, and coverage shortfall against a published federal benchmark. It is also the portfolio’s most explicit KPI governance showcase: one certified definition per metric, and every headline number validated twice."
-  },
-  {
-    "objectID": "projects/cascadia-staffing.html#business-problem",
-    "href": "projects/cascadia-staffing.html#business-problem",
-    "title": "Cascadia Staffing",
-    "section": "Business Problem",
-    "text": "Business Problem\nHealthcare staffing marketplaces exist because facilities can’t fully staff with employees: demand swings day to day, weekends run structurally short, and the gap gets filled with expensive agency labor. Those are measurable claims — PBJ records contract and employee hours separately, by role, for every facility-day. This build quantifies the market a staffing marketplace actually serves: how much labor is contingent, where reliance concentrates, how volatile daily demand is, and how often facilities run below expected staffing."
-  },
-  {
-    "objectID": "projects/cascadia-staffing.html#architecture",
-    "href": "projects/cascadia-staffing.html#architecture",
-    "title": "Cascadia Staffing",
-    "section": "Architecture",
-    "text": "Architecture\nLocal SQL Server star schema → Power BI import model — no cloud lakehouse; the modeling and governance discipline lives in the schema and the certified-measures layer.\nSource layer: CascadiaStaffing SQL Server star schema — 4 dimension tables + 2 fact tables.\n\nfact_staffing_day_role (21,140,864 rows, grain: facility × day × role × labor type, CY2025 Q4)\nfact_facility_day (1.32M rows, grain: facility × day) — added deliberately so census counts once per facility-day, making a 16× double-counting error structurally impossible rather than relying on measure authors to avoid it\n\nStaging: a Python raw → clean layer — Windows-1252 → UTF-8 decoding, UNPIVOT of the employee/contract hour pairs into a labor-type dimension, dedup on provnum × workdate, and suppression flags; suppressed hours stay NULL and are never zero-filled.\nSemantic model + report: Power BI import mode — a dedicated certified-measures layer where every KPI has exactly one definition, written into the measure itself. Page 1 (“The Contingent-Labor Market”) is built, validated, and shown below."
-  },
-  {
-    "objectID": "projects/cascadia-staffing.html#data-sources",
-    "href": "projects/cascadia-staffing.html#data-sources",
-    "title": "Cascadia Staffing",
-    "section": "Data Sources",
-    "text": "Data Sources\n\n\n\n\n\n\n\n\n\nSource\nType\nRows\nNotes\n\n\n\n\nCMS PBJ Daily Nurse Staffing\nFederal (CMS)\n1.32M raw facility-days → 21.1M modeled\nCY2025 Q4 · 14,362 facilities × 92 days · employee/contract hours unpivoted into a labor-type dimension across 8 nursing roles\n\n\n\nAttribution: CMS Payroll-Based Journal Daily Nurse Staffing — public domain federal data, derived from facility payroll submissions."
-  },
-  {
-    "objectID": "projects/cascadia-staffing.html#headline-skill-kpi-governance-on-real-data",
-    "href": "projects/cascadia-staffing.html#headline-skill-kpi-governance-on-real-data",
-    "title": "Cascadia Staffing",
-    "section": "Headline Skill: KPI Governance on Real Data",
-    "text": "Headline Skill: KPI Governance on Real Data\nPBJ has honest traps, and the build models them instead of papering over them:\n\nA null is not a zero. Suppressed/unreported hours stay NULL and are never zero-filled; 65% of fact rows are real reported zeros, and merging the two would silently corrupt the contract-labor ratio.\nUndefined means undefined. 351 facility-days report zero residents; hours-per-resident-day is excluded there — with an on-page exclusion counter — rather than divided into a fake zero.\nKill the trap structurally. Daily census arrives denormalized across 16 rows per facility-day; naive summation overstates resident-days by exactly 16× and still looks plausible on a chart. A facility-day grain table removes the mistake by design.\nOne definition per number. Every KPI card traces to a single certified measure with its definition stated on the page and embedded in the model.\nValidate twice. Every headline number was cross-checked against independent T-SQL run directly on the warehouse — and the state-level results reproduce independently published research (Vermont’s contract share matches LTCCC’s Q1 2025 figure to within a tenth of a point).\n\n\nKey Findings (CY2025 Q4)\n\n5.25% of all direct-care hours are contract labor — roughly double the ~3% pre-pandemic baseline, but well down from the ~11% peak of 2022: facilities are actively unwinding expensive agency contracts.\nThe average is not the market. State-level contingent reliance spans ~1% (Alabama) to ~24% (Vermont) — a marketplace’s demand lives in that tail, not the mean.\nLicensed-nurse scarcity shows up in the mix: contingent share is 5.98% for nurse roles vs 4.78% for aide roles.\nDaily demand is unplannable: the median facility’s total care hours swing ±10% day to day (coefficient of variation of daily hours).\n36.4% of facility-days run below the CMS ~3.48 total-nurse HPRD reference — even though the national average (3.76) clears it. Average adequate, distribution broken.\nA structural weekend cliff: staffing drops from 3.93 to 3.34 hours per resident-day every weekend — a recurring 15% shortfall."
-  },
-  {
-    "objectID": "projects/cascadia-staffing.html#the-report",
-    "href": "projects/cascadia-staffing.html#the-report",
-    "title": "Cascadia Staffing",
-    "section": "The Report",
-    "text": "The Report\n\n\n\nThe Contingent-Labor Market page — Power BI. Certified KPI cards for contingent penetration, staffing volatility, facility-days below expected staffing, and total nurse HPRD; contingent penetration by state; the weekend coverage cliff; and a data-quality footnote stating each metric’s certified definition."
-  },
-  {
-    "objectID": "projects/cascadia-staffing.html#opportunities-for-future-enhancements",
-    "href": "projects/cascadia-staffing.html#opportunities-for-future-enhancements",
-    "title": "Cascadia Staffing",
-    "section": "Opportunities for Future Enhancements",
-    "text": "Opportunities for Future Enhancements\n\nA Facility Explorer page for drill-down by facility, state, and role.\nAdditional PBJ quarters to extend the contingent-labor trend over time."
-  },
-  {
-    "objectID": "projects/cascadia-staffing.html#tech-stack",
-    "href": "projects/cascadia-staffing.html#tech-stack",
-    "title": "Cascadia Staffing",
-    "section": "Tech Stack",
-    "text": "Tech Stack\n\nSQL Server 2025 T-SQL Python CMS PBJ Data Power BI DAX Semantic Model (PBIP) PowerShell"
-  },
-  {
-    "objectID": "projects/cascadia-staffing.html#links",
-    "href": "projects/cascadia-staffing.html#links",
-    "title": "Cascadia Staffing",
-    "section": "Links",
-    "text": "Links\n\nBuild Repository — SQL DDL, Python acquisition/staging, one-command reproducible build (run_build.ps1), KPI validation scripts\nPower BI Handoff Doc — schema, validated row counts, and the data traps documented for the semantic-model layer\nAbout Cascadia"
+    "objectID": "about.html#skills",
+    "href": "about.html#skills",
+    "title": "About Aaron Robbins, AI Analytics Architect",
+    "section": "Skills",
+    "text": "Skills\nThe split below reflects the human and AI roles described in In Practice.\n\n  \n    Tools I work in directly\n    Power BI (data modeling, Power Query/M)TableauQlikSAP BusinessObjectsadvanced ExcelSQL (queries, joins, views, transformations)SAP HANAdimensional/star-schema & semantic modelingETL/ELT & data integrationdata governance & qualityGit / GitHub — version control and pull-request workflowsDatabricks — SQL analysis and validation\n  \n  \n    Tools I specify against and validate\n    PythonDAXDuckDBdbtMicrosoft FabricAzure data platforms\n  \n  \n    KPI & frameworks\n    KPI development & governanceleading/lagging indicator frameworksCritical Data Elements & common data modelsBI rationalizationRequirements definition & user acceptance testingIndependent validation, reconciliation & metric certification\n  \n  \n    Domains\n    healthcare (manufacturing, quality, pharmacy/public-health)ecommerce & retailworkforce/staffingfinancial analytics\n  \n  \n    Program & enablement\n    BI function ownershipanalytics program & portfolio managementAgile (Scrumban) / Scrum Masterstakeholder management across eleven countriesself-service enablementHiring, coaching & team developmentAI-assisted analytics delivery & agent directionData visualization & executive communication\n  \n\n\nSee the portfolio"
   }
 ]
