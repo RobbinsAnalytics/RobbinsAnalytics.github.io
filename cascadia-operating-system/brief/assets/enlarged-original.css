@@ -1,0 +1,21 @@
+/* Four original maps: wider geometry, larger type, same content and arrangement. */
+.whole-map:has(.enlarged-map) .whole-map-body{display:block;height:auto}
+.whole-map:has(.enlarged-map) .whole-map-canvas{height:calc(100svh - 110px);padding:.25rem}
+.whole-map:has(.enlarged-map) .map-inspector{border-left:0;border-top:1px solid #c3d0c7;overflow:visible;display:grid;grid-template-columns:17rem minmax(0,1fr);gap:.25rem 1.5rem;padding:.75rem 1rem}
+.whole-map:has(.enlarged-map) .map-inspector label{grid-column:1;margin:0}
+.whole-map:has(.enlarged-map) .map-inspector select{grid-column:1}
+.whole-map:has(.enlarged-map) .map-inspector-copy{grid-column:2;grid-row:1 / 3;margin:0;padding:.4rem 0 0}
+.whole-map:has(.enlarged-map) .map-detail-copy p{margin:.25rem 0 0}
+.map-view .enlarged-map .frame-title{font-size:28px!important}
+.map-view .enlarged-map .node-title{font-size:23px!important}
+.map-view .enlarged-map .node-detail{font-size:18px!important}
+#manager-model .enlarged-map .node-title,#manager-example .enlarged-map .node-title{font-size:22px!important}
+#manager-example .enlarged-map .node-detail{font-size:16px!important}
+.map-view .enlarged-map .output-title{font-size:28px!important}
+.map-view .enlarged-map .route-badge text,.map-view .enlarged-map .tag text{font-size:13px!important}
+.map-view .enlarged-map .direct,.map-view .enlarged-map .route-label{font-size:17px!important}
+.map-view .enlarged-map .request-title{font-size:23px!important}
+.map-view .enlarged-map .request-role{font-size:17px!important}
+.map-view .enlarged-map .request-detail{font-size:16px!important}
+.map-view .enlarged-map .boundary-label{font-size:17px!important}
+@media print{.whole-map:has(.enlarged-map) .whole-map-canvas{height:auto}.whole-map:has(.enlarged-map) .map-inspector{display:none}}

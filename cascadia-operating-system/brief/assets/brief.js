@@ -120,32 +120,11 @@ setIndexLayout();
 
 index.dataset.enhanced = '';
 
-const disclosureModes = new WeakMap();
 function setDiagramMode(target) {
-  if (!target || !target.clientWidth) return;
-  const disclosure = target.querySelector(".diagram-disclosure");
-  if (target.querySelector('svg.landscape-map')) { disclosure.open = true; return; }
-  const state = disclosureModes.get(disclosure);
-  if (!state) return;
-  const wide = target.clientWidth >= 70 * parseFloat(getComputedStyle(document.documentElement).fontSize);
-  if (state.wide === wide) return;
-  state.wide = wide;
-  disclosure.open = wide || state.compactOpen;
+  const disclosure = target?.querySelector('.diagram-disclosure');
+  if (disclosure) disclosure.open = true;
 }
-const resizeMaps = new ResizeObserver(entries => {
-  for (const { target } of entries) setDiagramMode(target);
-});
-for (const disclosure of document.querySelectorAll(".diagram-disclosure")) {
-  const state = { wide: undefined, compactOpen: false };
-  disclosureModes.set(disclosure, state);
-  disclosure.querySelector("summary").addEventListener("click", event => {
-    if (state.wide) return;
-    event.preventDefault();
-    state.compactOpen = !disclosure.open;
-    disclosure.open = state.compactOpen;
-  });
-  resizeMaps.observe(disclosure.closest(".map-view"));
-}
+for (const disclosure of document.querySelectorAll('.diagram-disclosure')) disclosure.open = true;
 const measureTabs = new ResizeObserver(() => {
   const height = Math.max(...levels.map(level => level.querySelector(".view-tabs").offsetHeight));
   document.documentElement.style.setProperty("--sticky-clearance", (height + 24) + "px");
