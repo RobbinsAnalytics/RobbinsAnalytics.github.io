@@ -1,0 +1,43 @@
+/* Desktop landscape maps: four operating areas, complete relationships, readable names. */
+.whole-map.landscape-reader{border:0;border-radius:0;overflow:visible}
+.landscape-reader .whole-map-bar{display:none}
+.landscape-reader .whole-map-body{display:block;height:auto}
+.landscape-reader .whole-map-canvas{height:min(calc(100svh - var(--sticky-clearance,80px) - 90px),calc((100cqw - 1rem) * .4));padding:0;min-height:260px}
+.landscape-reader .map-inspector{display:grid;grid-template-columns:minmax(15rem,21rem) minmax(0,1fr);gap:.25rem 1rem;border-left:0;border-top:1px solid #c3d0c7;margin-top:.6rem;padding:.75rem;overflow:visible}
+.landscape-reader .map-inspector label{margin:0;align-self:end}
+.landscape-reader .map-inspector select{grid-column:1;grid-row:2}
+.landscape-reader .map-inspector-copy{grid-column:2;grid-row:1 / span 2;border-top:0;border-left:3px solid var(--detail-color);margin:0;padding:0 0 0 1rem;align-self:center}
+.landscape-reader .map-detail-copy p{margin:.3rem 0 0}
+.map-view:has(.landscape-map) .brief-legend{margin:.2rem 0;font-size:.8rem}
+.map-view:has(.landscape-map) .brief-handoff{margin:.2rem 0;font-size:.8rem}
+.map-view:has(.landscape-map) figure{padding:.2rem;margin-top:.25rem}
+.landscape-map .landscape-boundary{fill:#fff;stroke:#b9c8bf;stroke-width:1.4}
+.landscape-map .landscape-boundary-label{font-size:18px;fill:#52695f;font-weight:650;letter-spacing:1px}
+.landscape-map .landscape-map-heading{font-size:26px;font-weight:700;fill:#102a26}
+.landscape-map .landscape-map-subtitle{font-size:20px;fill:#52695f}
+.map-view .landscape-map .frame rect{stroke-width:1.4}
+.map-view .landscape-map .frame.d rect{fill:#eaf3fa;stroke:#8aaec5}
+.map-view .landscape-map .frame.g rect{fill:#f2eafa;stroke:#af9ac4}
+.map-view .landscape-map .frame.b rect{fill:#fff2db;stroke:#caa05b}
+.map-view .landscape-map .frame.s rect{fill:#e5f4ef;stroke:#84b2a3}
+.map-view .landscape-map .frame.r rect{fill:#f3f4ef;stroke:#9caaa2}
+.map-view .landscape-map .frame-title{font-size:24px!important;font-weight:750;fill:#102a26}
+.map-view .landscape-map .node rect{fill:#fff;stroke:#a4b3ab;stroke-width:1.25}
+.map-view .landscape-map .node.o rect{fill:#d4f36b;stroke:#648737;stroke-width:2}
+.map-view .landscape-map .node-title{font-size:22px!important;fill:#102a26;font-weight:700}
+.map-view .landscape-map .node-detail{font-size:18px!important;fill:#405750;font-weight:400}
+.map-view .landscape-map .request-card rect{fill:#0f2c25;stroke:#345e47;stroke-width:1.5}
+.map-view .landscape-map .request-title{font-size:22px!important;fill:#d4f36b;font-weight:750}
+.map-view .landscape-map .request-detail{font-size:20px!important;fill:#f5f4ec}
+.landscape-map .icon path{fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.landscape-map .icon.d path{stroke:#285d85}.landscape-map .icon.g path{stroke:#694988}.landscape-map .icon.b path{stroke:#875410}.landscape-map .icon.s path{stroke:#176558}.landscape-map .icon.r path{stroke:#4c5751}.landscape-map .icon.o path{stroke:#37602a}
+.map-view .landscape-map .edge{stroke-width:1.4;fill:none;vector-effect:non-scaling-stroke;stroke-linejoin:round;opacity:.8}
+.map-view .landscape-map .edge.req{stroke-width:2.6;opacity:1}
+.map-view .landscape-map .edge.feedback{stroke-dasharray:5 4}
+.map-view .landscape-map .landscape-badge text{font-size:20px!important;font-weight:750;stroke:none!important}
+.map-view .landscape-map .landscape-badge circle:not(.connector-hit){fill:#fff;stroke-width:1.5}
+.landscape-map .badge-leader{stroke-width:1;fill:none;stroke-dasharray:2 3;opacity:.6}
+.map-view .landscape-map.has-selection .edge{opacity:.16}
+.map-view .landscape-map.has-selection .edge.map-edge-active{opacity:1;stroke-width:3}
+.map-view .landscape-map.has-selection .edge.map-edge-active.req{stroke-width:4}
+@media print{.landscape-reader .whole-map-canvas{height:auto;min-height:0}.landscape-reader .map-inspector{display:none}}
