@@ -124,6 +124,7 @@ const disclosureModes = new WeakMap();
 function setDiagramMode(target) {
   if (!target || !target.clientWidth) return;
   const disclosure = target.querySelector(".diagram-disclosure");
+  if (target.querySelector('svg.landscape-map')) { disclosure.open = true; return; }
   const state = disclosureModes.get(disclosure);
   if (!state) return;
   const wide = target.clientWidth >= 70 * parseFloat(getComputedStyle(document.documentElement).fontSize);

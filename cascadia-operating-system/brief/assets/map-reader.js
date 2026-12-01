@@ -1,5 +1,6 @@
 // Keep meaningful labels at reading size. The locator retains the complete map.
 for (const diagram of document.querySelectorAll('.map-view svg.map, .map-view svg.network')) {
+  if (diagram.classList.contains('landscape-map')) continue;
   diagram.querySelectorAll('[data-route-color]').forEach(e=>e.style.setProperty('--edge-color',e.dataset.routeColor));
   diagram.querySelectorAll('[data-role-color]').forEach(e=>e.style.setProperty('--badge-color',e.dataset.roleColor));
   const original = diagram.viewBox.baseVal;
